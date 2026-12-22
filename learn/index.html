@@ -112,6 +112,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 #lesson1 .reg-vals dd{margin:0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums}
 #lesson1 .rule{background:var(--copper-soft);border-radius:5px;padding:11px 14px;max-width:72ch}
 #lesson1 .rule code{background:var(--surface)}
+#lesson1 .plain{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:9px;max-width:72ch;font-size:17px}
+#lesson1 .plain h4{margin:0;font-size:18px;color:var(--teal)}
+#lesson1 .plain p{margin:0}
+#lesson1 .deeper{border:1px dashed var(--line);border-radius:5px;padding:10px 12px;background:var(--bg)}
+#lesson1 .deeper>summary{color:var(--muted)}
+#lesson1 .next-up{color:var(--muted)}
 #lesson1 .recap{background:var(--teal-soft);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
 #lesson1 .recap h4{margin:0}
 #lesson1 .problem{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;min-width:0}
@@ -228,6 +234,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 #lesson2 .act:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
 #lesson2 .rule{background:var(--copper-soft);border-radius:5px;padding:11px 14px;max-width:72ch}
 #lesson2 .rule code{background:var(--surface)}
+#lesson2 .plain{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:9px;max-width:72ch;font-size:17px}
+#lesson2 .plain h4{margin:0;font-size:18px;color:var(--teal)}
+#lesson2 .plain p{margin:0}
+#lesson2 .deeper{border:1px dashed var(--line);border-radius:5px;padding:10px 12px;background:var(--bg)}
+#lesson2 .deeper>summary{color:var(--muted)}
+#lesson2 .next-up{color:var(--muted)}
 #lesson2 .recap{background:var(--teal-soft);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
 #lesson2 .recap h4{margin:0}
 #lesson2 .problem{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;min-width:0}
@@ -259,6 +271,135 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 #lesson2 .reg-vals{grid-template-columns:1fr 1fr}
 #lesson2 .bit b{font-size:17px}
 #lesson2 h2{font-size:30px}}
+#lesson3 *{box-sizing:border-box}
+#lesson3{font-size:16px;line-height:1.6}
+#lesson3 header.top,#lesson3 nav.blocks,#lesson3 main{max-width:800px;margin-inline:auto}
+#lesson3 h1,#lesson3 h2,#lesson3 h3,#lesson3 h4{font-family:var(--display);font-weight:600;letter-spacing:.01em;line-height:1.12;text-wrap:balance;margin:0}
+#lesson3 h1{font-size:clamp(38px,8vw,60px)}
+#lesson3 h2{font-size:34px}
+#lesson3 h3{font-size:26px}
+#lesson3 h4{font-size:20px;margin-top:10px}
+#lesson3 h3.sub{font-size:22px;margin-top:10px}
+#lesson3 p,#lesson3 ul,#lesson3 ol,#lesson3 figure,#lesson3 dl{margin:0}
+#lesson3 ul,#lesson3 ol{padding-left:22px;display:flex;flex-direction:column;gap:6px}
+#lesson3 a{color:var(--teal)}
+#lesson3 a:focus-visible,#lesson3 button:focus-visible,#lesson3 input:focus-visible,#lesson3 summary:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+#lesson3 code{font-family:var(--mono);font-size:.88em;background:var(--code-bg);padding:.08em .32em;border-radius:3px;overflow-wrap:anywhere}
+#lesson3 pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal}
+#lesson3 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--copper)}
+#lesson3 header.top{padding-block:28px 22px;display:flex;flex-direction:column;gap:12px}
+#lesson3 .back{font-size:14px;width:fit-content}
+#lesson3 .lede{color:var(--muted);max-width:66ch}
+#lesson3 .plan-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:6px}
+#lesson3 .plan-grid a{background:var(--surface);padding:10px 12px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px;min-width:0}
+#lesson3 .plan-grid a:hover{background:var(--teal-soft)}
+#lesson3 .plan-grid b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--teal)}
+#lesson3 .plan-grid span{font-size:13.5px;line-height:1.3}
+#lesson3 nav.blocks{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:4px;overflow-x:auto;padding-block:8px;border-bottom:1px solid var(--line)}
+#lesson3 nav.blocks a{font-family:var(--mono);font-size:12.5px;white-space:nowrap;text-decoration:none;color:var(--ink);padding:5px 9px;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+#lesson3 nav.blocks a:hover{border-color:var(--copper)}
+#lesson3 main{display:flex;flex-direction:column;gap:44px;padding-block:28px 72px}
+#lesson3 .block{display:flex;flex-direction:column;gap:16px;min-width:0}
+#lesson3 .block-head{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:start;border-bottom:2px solid var(--ink);padding-bottom:10px}
+#lesson3 .block-head .eyebrow{grid-column:1;grid-row:1}
+#lesson3 .block-head h2{grid-column:1;grid-row:2}
+#lesson3 .tick{grid-column:2;grid-row:1/3;align-self:center;font-size:14px;display:flex;gap:7px;align-items:center;cursor:pointer;color:var(--muted)}
+#lesson3 .tick input,#lesson3 .done-box input{width:20px;height:20px;accent-color:var(--done);cursor:pointer;margin:0}
+#lesson3 .lesson{display:flex;flex-direction:column;gap:13px;min-width:0;padding-block:6px 24px;border-bottom:1px solid var(--line)}
+#lesson3 .lesson:last-child{border-bottom:0;padding-bottom:0}
+#lesson3 .lesson h3{display:flex;gap:10px;align-items:baseline}
+#lesson3 .lesson h3 .n{font-family:var(--mono);font-size:15px;font-weight:500;color:var(--copper);flex:none}
+#lesson3 .lesson>p,#lesson3 .block>p,#lesson3 .sol-body>p{max-width:72ch}
+#lesson3 .cb{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--code-bg);min-width:0}
+#lesson3 .cb figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:5px 10px;font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);min-height:32px}
+#lesson3 .cb pre{margin:0;padding:11px 12px;overflow-x:auto;font-family:var(--mono);font-size:13.5px;line-height:1.5}
+#lesson3 .cb.term{background:var(--term-bg);border-color:var(--term-bg)}
+#lesson3 .cb.term figcaption{color:var(--term-muted);border-bottom-color:var(--term-line)}
+#lesson3 .cb.term pre{color:var(--term-ink)}
+#lesson3 .cb.out{background:var(--teal-soft);border-color:var(--teal)}
+#lesson3 .cb.out figcaption{color:var(--teal);border-bottom-color:var(--teal)}
+#lesson3 .cb.asm{background:var(--surface)}
+#lesson3 .copy{font-family:var(--mono);font-size:11.5px;padding:2px 8px;border:1px solid currentColor;border-radius:3px;background:transparent;color:inherit;cursor:pointer}
+#lesson3 .copy:hover{color:var(--copper)}
+#lesson3 .side{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+#lesson3 .side>*{min-width:0}
+#lesson3 .pipe{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1fr;gap:4px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px}
+#lesson3 .stage{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;padding:8px 4px;border:1px solid var(--line);border-radius:4px;min-width:0}
+#lesson3 .stage small{font-size:11.5px;color:var(--muted);line-height:1.2}
+#lesson3 .arrow{font-family:var(--mono);font-size:10.5px;color:var(--copper);text-align:center;line-height:1.3}
+#lesson3 .arrow::after{content:"\2192";display:block;font-size:15px}
+#lesson3 .arrow code{background:none;padding:0;font-size:inherit}
+#lesson3 .scroll{overflow-x:auto;min-width:0}
+#lesson3 table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--surface)}
+#lesson3 th,#lesson3 td{text-align:left;padding:7px 10px;border:1px solid var(--line);vertical-align:top}
+#lesson3 th{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--muted)}
+#lesson3 th small{font-size:11px;font-family:var(--body)}
+#lesson3 table.nums td{font-variant-numeric:tabular-nums}
+#lesson3 tr.hit td{background:var(--copper-soft)}
+#lesson3 .reg{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:12px}
+#lesson3 .reg-bits{display:grid;grid-template-columns:repeat(16,1fr);gap:3px}
+#lesson3 .bit{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 6px;border:1px solid var(--line);border-radius:4px;background:var(--soft);color:var(--ink);cursor:pointer;font-family:var(--mono);min-width:0}
+#lesson3 .bit b{font-size:18px;font-weight:500;line-height:1.1}
+#lesson3 .bit small{font-size:10.5px;color:var(--muted)}
+#lesson3 .bit.fld{border-color:var(--copper);border-width:2px;padding:6px 0 5px}
+#lesson3 .bit.fld small{color:var(--copper)}
+#lesson3 .bit[aria-pressed="true"]{background:var(--teal);color:var(--surface)}
+#lesson3 .bit[aria-pressed="true"]:not(.fld){border-color:var(--teal)}
+#lesson3 .bit[aria-pressed="true"] small{color:var(--surface)}
+#lesson3 .reg-bin{font-family:var(--mono);font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#lesson3 .reg-vals{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#lesson3 .reg-vals dt{font-size:12px;color:var(--muted)}
+#lesson3 .reg-vals dd{margin:0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums}
+#lesson3 .reg-acts{display:flex;flex-wrap:wrap;gap:8px}
+#lesson3 .act{font-family:var(--mono);font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:4px;background:var(--soft);color:var(--ink);cursor:pointer}
+#lesson3 .act:hover{border-color:var(--copper)}
+#lesson3 .act:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+#lesson3 .gray-rows{display:flex;flex-direction:column;gap:10px}
+#lesson3 .gray-row{display:grid;grid-template-columns:7.5em auto 1fr;gap:12px;align-items:center}
+#lesson3 .gray-row small{color:var(--muted)}
+#lesson3 .gray-bits{display:flex;gap:5px}
+#lesson3 .gray-bits b{font-family:var(--mono);font-weight:500;font-size:20px;width:36px;padding:6px 0;text-align:center;border:2px solid var(--line);border-radius:4px;background:var(--soft)}
+#lesson3 .gray-bits b.on{background:var(--teal);color:var(--surface)}
+#lesson3 .gray-bits b.ch{border-color:var(--copper);box-shadow:0 0 0 2px var(--copper-soft)}
+#lesson3 .rule{background:var(--copper-soft);border-radius:5px;padding:11px 14px;max-width:72ch}
+#lesson3 .rule code{background:var(--surface)}
+#lesson3 .plain{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:9px;max-width:72ch;font-size:17px}
+#lesson3 .plain h4{margin:0;font-size:18px;color:var(--teal)}
+#lesson3 .plain p{margin:0}
+#lesson3 .deeper{border:1px dashed var(--line);border-radius:5px;padding:10px 12px;background:var(--bg)}
+#lesson3 .deeper>summary{color:var(--muted)}
+#lesson3 .next-up{color:var(--muted)}
+#lesson3 .recap{background:var(--teal-soft);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+#lesson3 .recap h4{margin:0}
+#lesson3 .problem{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;min-width:0}
+#lesson3 details{min-width:0}
+#lesson3 summary{cursor:pointer;font-weight:500}
+#lesson3 .hint{border-top:1px solid var(--line);padding-top:10px}
+#lesson3 .hint p{margin-top:6px;color:var(--muted)}
+#lesson3 .sol{border:1px solid var(--line);border-radius:5px;background:var(--bg);padding:10px 12px}
+#lesson3 .sol-body{display:flex;flex-direction:column;gap:12px;margin-top:12px;min-width:0}
+#lesson3 .qa{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+#lesson3 .qa details{border-bottom:1px solid var(--line);padding:12px 14px}
+#lesson3 .qa details:last-child{border-bottom:0}
+#lesson3 .ans{margin-top:8px;padding-left:12px;border-left:3px solid var(--teal);max-width:72ch}
+#lesson3 .quiz{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#lesson3 .q{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+#lesson3 .q-n{font-family:var(--mono);font-size:12px;color:var(--copper)}
+#lesson3 .snip{margin:0;background:var(--code-bg);border-radius:4px;padding:9px 10px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.5}
+#lesson3 .q details p{margin-top:6px;font-size:14.5px}
+#lesson3 .finish{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px}
+#lesson3 .exit{font-size:15px}
+#lesson3 .done-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
+#lesson3 .done-box{display:flex;gap:9px;align-items:center;font-weight:500;cursor:pointer}
+#lesson3 .tomorrow{color:var(--muted);font-size:14.5px}
+@media (max-width:700px){#lesson3 .plan-grid{grid-template-columns:repeat(3,1fr)}
+#lesson3 .pipe{grid-template-columns:1fr;justify-items:stretch}
+#lesson3 .arrow::after{content:"\2193"}
+#lesson3 .side,#lesson3 .quiz{grid-template-columns:1fr}
+#lesson3 .reg-bits{grid-template-columns:repeat(8,1fr)}
+#lesson3 .reg-vals{grid-template-columns:1fr 1fr}
+#lesson3 .bit b{font-size:17px}
+#lesson3 h2{font-size:30px}}
 /* ---- plan view */
 #planView *{box-sizing:border-box}
 #planView{font-size:15px;line-height:1.55}
@@ -613,7 +754,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   <a class="back" href="#top" data-open="plan">Back to the 60-day plan</a>
   <div class="eyebrow">D01 · 0x01 · Week 1 · C, rebuilt from the metal</div>
   <h1>How C Becomes Machine Code</h1>
-  <p class="lede">Everything for today is on this page. You do not need a book. Assume you remember nothing and work from the top down. Every code sample and output below was compiled and run on your Mac (Intel, Apple clang 15).</p>
+  <p class="lede">Everything for today is on this page. You do not need a book. Each topic starts in plain words. Boxes marked "Go deeper" are optional: skip them the first time. Assume you remember nothing and work from the top down. Every code sample and output below was compiled and run on your Mac (Intel, Apple clang 15).</p>
   <div class="plan-grid" role="list" aria-label="Today's three hours">
     <a role="listitem" href="#setup"><b>10 min</b><span>Set up</span></a>
     <a role="listitem" href="#read"><b>60 min</b><span>Read</span></a>
@@ -653,6 +794,10 @@ printf 'build/\n*.o\n*.i\n*.s\napp\nub_*\n' &gt; .gitignore</code></pre></figure
 
   <article class="lesson">
     <h3><span class="n">1</span> What the CPU actually runs</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Think of a cook who can only follow tiny steps: pick up an egg, crack it, stir once. The cook cannot follow "make an omelette". Someone has to break that into tiny steps first.</p>
+<p>The CPU is the cook. Your C code is "make an omelette". The compiler writes the list of tiny steps. The cook's hands are the <b>registers</b>: only a few things fit in them, but they are the fastest place to work.</p>
+    </div>
     <p>A CPU does not understand C. It runs <b>machine instructions</b>, which are numbers stored in memory. Each one does something tiny: copy a value, add two values, compare two values, jump somewhere else.</p>
     <p>Those instructions work on <b>registers</b>, a small set of very fast storage slots inside the CPU. A Cortex-M4 has 16 of them, named <code>r0</code> to <code>r15</code>. Three have special jobs: <code>r13</code> is the stack pointer (<code>sp</code>), <code>r14</code> holds the return address (<code>lr</code>), and <code>r15</code> is the program counter (<code>pc</code>), which points at the next instruction.</p>
     <p>Assembly language is the human-readable spelling of those numbers. C is a higher-level language, and the compiler toolchain translates it down. Today you learn exactly how, because almost every hard firmware bug lives in the gap between what your C says and what the machine does.</p>
@@ -660,6 +805,10 @@ printf 'build/\n*.o\n*.i\n*.s\napp\nub_*\n' &gt; .gitignore</code></pre></figure
 
   <article class="lesson">
     <h3><span class="n">2</span> The four stages of a build</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Think of publishing a book. First you <b>paste in</b> all the quotes and pages from other books. Then you <b>translate</b> each chapter. Then you <b>print</b> each chapter. Last, you <b>bind</b> the chapters into one book and fill in every "see page __".</p>
+<p>Building a C program is those four steps in that order: preprocess, compile, assemble, link. If you know which step failed, you know where to look.</p>
+    </div>
     <p>When you run <code>clang main.c</code>, four separate tools run in order. Interviewers ask this directly, and each stage produces its own kind of error.</p>
     <div class="pipe" role="img" aria-label="main.c goes through the preprocessor to main.i, the compiler to main.s, the assembler to main.o, and the linker to an executable">
       <div class="stage"><code>main.c</code><small>your source</small></div>
@@ -721,6 +870,7 @@ SQUARE2(1 + 2)              /* becomes ((1 + 2) * (1 + 2)), which is 9 */</code>
 
     <h4>Stage 3: the assembler produces an object file</h4>
     <p>It turns assembly into real machine code inside a <code>.o</code> file. Some addresses are still unknown: <code>main</code> calls <code>scaled_add</code>, but nothing yet says where that function will live. The assembler leaves a note called a <b>relocation</b> for the linker to fill in. You can see the unresolved names with <code>nm</code>.</p>
+    <details class="deeper"><summary>Go deeper: list the names with nm</summary><div class="sol-body">
     <figure class="cb term"><figcaption><span>Terminal</span><button class="copy" type="button">Copy</button></figcaption><pre><code>clang -c main.c -o main.o
 clang -c calc.c -o calc.o
 nm main.o
@@ -733,6 +883,7 @@ nm calc.o</code></pre></figure>
 calc.o:
 0000000000000000 T _scaled_add</code></pre></figure>
     <p><code>T</code> means defined here, in the text (code) section. <code>U</code> means used here but undefined here. A lowercase <code>t</code> means defined here but private to this file, which is what the <code>static</code> keyword does to a function. The leading underscore is a macOS naming detail. Linux and embedded ELF files do not have it.</p>
+    </div></details>
 
     <h4>Stage 4: the linker connects everything</h4>
     <p>It matches every <code>U</code> to a <code>T</code>, fills in the relocations, assigns final addresses and writes the executable. Try linking with a piece missing.</p>
@@ -763,6 +914,10 @@ $ ./app
 
   <article class="lesson">
     <h3><span class="n">3</span> How big is each type?</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>A type is a box, and its size says how big a number fits inside. The surprise is that boxes with the same name can be different sizes on different machines, the way a "medium" coffee differs between shops.</p>
+<p>So when the size matters, do not say "medium". Say the exact size: <code>uint32_t</code> is always 32 bits.</p>
+    </div>
     <p>C does not fix the size of <code>int</code>. It only sets minimums (<code>int</code> must be at least 16 bits), and each platform chooses. The common choices have names, where I means int, L means long and P means pointer.</p>
     <div class="scroll"><table class="nums">
       <thead><tr><th>Type</th><th>ILP32<br><small>Cortex-M, 32-bit Arm</small></th><th>LP64<br><small>your Mac, 64-bit Linux</small></th><th>LLP64<br><small>64-bit Windows</small></th></tr></thead>
@@ -776,16 +931,22 @@ $ ./app
       </tbody>
     </table></div>
     <p>Sizes are in bytes. The highlighted rows are the ones that break code when you move it between platforms. So <b>use <code>stdint.h</code> types</b> such as <code>uint8_t</code>, <code>int16_t</code> and <code>uint32_t</code> for registers, packet formats and anything else with a required width.</p>
+    <details class="deeper"><summary>Go deeper: even char is different on your Mac and on Cortex-M</summary><div class="sol-body">
     <p>Even <code>char</code> varies. On your Mac it is signed. On Cortex-M it is unsigned. Look at what this one-line function compiles to for each:</p>
     <figure class="cb code"><figcaption><span>One line of C</span></figcaption><pre><code>int is_neg(char c) { return c &lt; 0; }</code></pre></figure>
     <figure class="cb asm"><figcaption><span>Cortex-M4 at -O2: the answer is always 0</span></figcaption><pre><code>is_neg:
     movs  r0, #0      @ return 0, c is never negative here
     bx    lr          @ return to caller</code></pre></figure>
     <p>The same source gives a real comparison on your Mac and a constant 0 on the target. Use <code>char</code> for text only. For numbers, say <code>int8_t</code> or <code>uint8_t</code>.</p>
+    </div></details>
   </article>
 
   <article class="lesson">
     <h3><span class="n">4</span> Two's complement: how negative numbers work</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Picture a car's odometer showing 0000. Roll it back by one and it shows 9999. So 9999 can stand for "one before zero", which is −1.</p>
+<p>Computers do the same with bits. In 8 bits, one step back from <code>0000 0000</code> is <code>1111 1111</code>, and that is −1. The bits do not know if they are negative. <b>You</b> decide how to read them when you choose a signed or unsigned type.</p>
+    </div>
     <p>A byte is 8 bits, and each bit has a place value. As an <b>unsigned</b> number, the places are 128, 64, 32, 16, 8, 4, 2, 1. As a <b>signed</b> number, one thing changes: the top place is worth <b>−128</b> instead of +128.</p>
     <p>Click the bits below. The default pattern, <code>0xFA</code>, is 250 as unsigned and −6 as signed. These are the same bits read two different ways.</p>
     <div class="reg" id="reg">
@@ -804,8 +965,9 @@ $ ./app
 
 check: -128 + 64 + 32 + 16 + 8 + 2 = -6</code></pre></figure>
     <p>CPUs use this system because the same adder circuit works for signed and unsigned. Adding 250 and 6 overflows 8 bits and leaves 0. Adding −6 and 6 also gives 0, using the same bits and the same hardware.</p>
+    <p><b>Range for N bits:</b> −2<sup>N−1</sup> to 2<sup>N−1</sup>−1. For 8 bits that is −128 to 127.</p>
+    <details class="deeper"><summary>Go deeper: the odd one out, widening, and shift against divide</summary><div class="sol-body">
     <ul>
-      <li><b>Range for N bits:</b> −2<sup>N−1</sup> to 2<sup>N−1</sup>−1. For 8 bits that is −128 to 127.</li>
       <li><b>The asymmetry:</b> there is no +128 in 8 bits. For the same reason <code>-INT_MIN</code> and <code>abs(INT_MIN)</code> overflow, which is undefined behavior.</li>
       <li><b>Widening:</b> a signed value copies its top bit upward (sign extension). An unsigned value fills with zeros (zero extension). So the source type decides the result:</li>
     </ul>
@@ -815,10 +977,15 @@ check: -128 + 64 + 32 + 16 + 8 + 2 = -6</code></pre></figure>
     <ul>
       <li><b>Shift vs divide:</b> dividing truncates toward zero, while right-shifting a negative number rounds down on your compilers. So <code>-7 / 2</code> is −3, <code>-7 % 2</code> is −1, but <code>-7 &gt;&gt; 1</code> is −4. Do not replace a division by 2 with a shift on signed values.</li>
     </ul>
+    </div></details>
   </article>
 
   <article class="lesson">
     <h3><span class="n">5</span> Integer promotion: the rule behind most C traps</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Imagine a kitchen that refuses to mix anything in a small cup. Whatever you bring, it first pours it into a big bowl, mixes there, and hands you the bowl.</p>
+<p>C does this with small numbers. A <code>uint8_t</code> is a small cup. Before adding, C pours it into an <code>int</code>, the big bowl. So 200 + 100 is 300, even though 300 does not fit in a <code>uint8_t</code>. The trouble starts when you pour the result back into the small cup: it spills, and you get 44.</p>
+    </div>
     <p>C applies two rules before it does any arithmetic. Learn them word for word.</p>
     <div class="rule"><b>Rule 1, promotion.</b> Anything smaller than <code>int</code> (<code>char</code>, <code>short</code>, <code>uint8_t</code>, <code>uint16_t</code>) is converted to <code>int</code> before arithmetic, on any platform where <code>int</code> can hold all its values.</div>
     <div class="rule"><b>Rule 2, the common type.</b> If the two sides then differ, they convert to one type. The wider type wins. At equal width, <b>unsigned wins</b>, so a negative signed value becomes a huge positive number.</div>
@@ -839,6 +1006,7 @@ uint8_t c = a + b;    /* 44. Storing keeps the low 8 bits: 300 mod 256 */</code>
     <figure class="cb code"><figcaption><span>Rule 2</span></figcaption><pre><code>(unsigned)-1 &gt; 0;      /* true. -1 becomes 4294967295 */
 -1 &lt; 1u;               /* FALSE. -1 converts to 4294967295, which is not less than 1 */</code></pre></figure>
 
+    <details class="deeper"><summary>Go deeper: three more traps (4, 5 and 6)</summary><div class="sol-body">
     <h4>Trap 4: the same code on a different platform</h4>
     <figure class="cb code"><figcaption><span>Rule 2, depends on the size of long</span></figcaption><pre><code>long l = -1;
 unsigned u = 1;
@@ -861,11 +1029,16 @@ for (size_t k = n - 1; k &gt;= 0; k--)    /* k &gt;= 0 is ALWAYS true: 2, 1, 0, 
 
 for (size_t k = n; k-- &gt; 0; )          /* correct: 2, 1, 0, then stops */
     use(k);</code></pre></figure>
+    </div></details>
     <p><b>Warnings will not save you every time.</b> With <code>-Wall -Wextra</code>, your compiler flagged <code>i &lt; u</code> on two variables, but said nothing about <code>-1 &lt; 1u</code> or the loop above. Runtime sanitizers only catch code paths that actually run. You need to know these rules yourself.</p>
   </article>
 
   <article class="lesson">
     <h3><span class="n">6</span> Undefined behavior and the optimizer</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>You tell a helper: "The back door is always locked." To save time, the helper stops checking it. One day you leave it open. The helper still walks past, because you promised.</p>
+<p>C has a list of things your code promises never to do, such as making an <code>int</code> go past its largest value. The compiler trusts the promise and removes checks to go faster. If you break the promise, nobody is watching the door. That is <b>undefined behavior</b>.</p>
+    </div>
     <p>The C standard sorts surprising behavior into three groups. Interviewers like this distinction.</p>
     <div class="scroll"><table>
       <thead><tr><th>Category</th><th>Meaning</th><th>Examples</th></tr></thead>
@@ -896,7 +1069,8 @@ clang -std=c11 -O0 -w -fsanitize=undefined ub.c -o ub_san &amp;&amp; ./ub_san</c
     <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>-O0:        will_grow(INT_MAX) = 0
 -O2:        will_grow(INT_MAX) = 1
 sanitizer:  runtime error: signed integer overflow: 2147483647 + 1 cannot be represented in type 'int'</code></pre></figure>
-    <p><b>The same source gives different answers at different optimization levels.</b> This is how you get a bug that only appears in the release build. Here is what the compiler generated for Cortex-M4 at <code>-O2</code>:</p>
+    <p><b>The same source gives different answers at different optimization levels.</b> This is how you get a bug that only appears in the release build.</p>
+    <details class="deeper"><summary>Go deeper: the Cortex-M4 code, with the check deleted</summary><div class="sol-body">
     <div class="side">
       <figure class="cb asm"><figcaption><span>int x: comparison deleted</span></figcaption><pre><code>will_grow:
     movs  r0, #1      @ always return 1
@@ -907,6 +1081,7 @@ sanitizer:  runtime error: signed integer overflow: 2147483647 + 1 cannot be rep
     movne  r0, #1       @ return 1
     bx     lr           @ else return 0</code></pre></figure>
     </div>
+    </div></details>
     <p>Unsigned overflow is well defined (it wraps around), so that check has to stay. This matters for real safety checks:</p>
     <figure class="cb code"><figcaption><span>Checking for overflow</span></figcaption><pre><code>if (a + b &lt; a) { ... }                      /* WRONG for signed. The overflow already happened, so the compiler may delete this */
 if (b &gt; 0 &amp;&amp; a &gt; INT_MAX - b) { ... }       /* correct: tests before adding */
@@ -915,6 +1090,10 @@ if (__builtin_add_overflow(a, b, &amp;r)) { ... }  /* correct: gcc and clang bui
 
   <article class="lesson">
     <h3><span class="n">7</span> Reading assembly: -O0 against -O2</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Two people do the same errands. The first writes down every step in a notebook, and reads it back before doing the next one. Slow, but easy to follow. The second keeps it all in their head and skips what is not needed. Fast, but hard to follow.</p>
+<p><code>-O0</code> is the first person: good for debugging. <code>-O2</code> is the second: good for the product you ship. The C code is the same.</p>
+    </div>
     <p>You only need four facts to read simple Arm code. Under the Arm calling convention:</p>
     <ul>
       <li>Function arguments arrive in <code>r0</code>, <code>r1</code>, <code>r2</code>, <code>r3</code>.</li>
@@ -943,6 +1122,7 @@ if (__builtin_add_overflow(a, b, &amp;r)) { ... }  /* correct: gcc and clang bui
     bx    lr</code></pre></figure>
     </div>
     <p><code>-O0</code> keeps every variable in memory, so a debugger can show it. <code>-O2</code> keeps values in registers or removes them, which is why a debugger says "optimized out". It is also why memory-mapped hardware registers need <code>volatile</code>, which you will cover on Day 6.</p>
+    <details class="deeper"><summary>Go deeper: watch the compiler delete a whole loop</summary><div class="sol-body">
     <p>The optimizer can also remove a whole loop:</p>
     <figure class="cb code"><figcaption><span>A loop in C</span></figcaption><pre><code>int sum_to(int n)
 {
@@ -966,6 +1146,7 @@ if (__builtin_add_overflow(a, b, &amp;r)) { ... }  /* correct: gcc and clang bui
     subs   r0, #1             @ subtract 1
     bx     lr</code></pre></figure>
     <p>The compiler replaced your loop with the closed-form sum formula. It takes the same time for any <code>n</code>. So when you read optimized code, expect its shape to differ from the source.</p>
+    </div></details>
     <div class="recap">
       <h4>Before you move on, say these from memory</h4>
       <ol>
@@ -1428,7 +1609,7 @@ printf("%llu", (unsigned long long)v);</code></pre><details><summary>Answer</sum
   <a class="back" href="#top" data-open="plan">Back to the 60-day plan</a>
   <div class="eyebrow">D02 · 0x02 · Week 1 · C, rebuilt from the metal</div>
   <h1>Bits, Masks and Register Fields</h1>
-  <p class="lede">Everything for today is on this page. You do not need a book. Every number is shown in binary, one step at a time. Every code sample, output and assembly listing below was compiled and run on your Mac (Intel, Apple clang 15), or compiled for Cortex-M4 with the same clang.</p>
+  <p class="lede">Everything for today is on this page. You do not need a book. Each topic starts in plain words. Boxes marked "Go deeper" are optional: skip them the first time. Every number is shown in binary, one step at a time. Every code sample, output and assembly listing below was compiled and run on your Mac (Intel, Apple clang 15), or compiled for Cortex-M4 with the same clang.</p>
   <div class="plan-grid" role="list" aria-label="Today's three hours">
     <a role="listitem" href="#d2-setup"><b>10 min</b><span>Set up, warm up</span></a>
     <a role="listitem" href="#d2-read"><b>65 min</b><span>Read</span></a>
@@ -1525,6 +1706,10 @@ x &amp; (x - 1) = 0010 0000   (32)</code></pre></figure>
 
   <article class="lesson">
     <h3><span class="n">1</span> Bits, positions and masks</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Think of a wall with 32 light switches, numbered from the right starting at 0. Each one is on (1) or off (0). That is a 32-bit register.</p>
+<p>A <b>mask</b> is a sheet of cardboard with holes cut in it. Lay it over the switches and you can only touch the ones behind a hole. A 1 in the mask is a hole. A 0 is cardboard.</p>
+    </div>
     <p>A 32-bit register is 32 switches in a row. Each switch is a <b>bit</b>, and it is either 0 or 1.</p>
     <p>Bits are numbered from the <b>right</b>, starting at 0. So the rightmost bit is bit 0, and the leftmost bit of a 32-bit value is bit 31. Bit <code>n</code> is worth 2<sup>n</sup>: bit 0 is worth 1, bit 3 is worth 8, bit 5 is worth 32.</p>
     <figure class="cb code"><figcaption><span>Bit numbers for one byte</span></figcaption><pre><code>bit number:   7 6 5 4  3 2 1 0
@@ -1549,6 +1734,10 @@ value 0xA5:   1 0 1 0  0 1 0 1      = 128 + 32 + 4 + 1 = 165</code></pre></figur
 
   <article class="lesson">
     <h3><span class="n">2</span> The four basic moves: set, clear, toggle, test</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>There are only four things you can do with a light switch: turn it on, turn it off, flip it, or look at it. In bit language those are <b>set</b>, <b>clear</b>, <b>toggle</b> and <b>test</b>.</p>
+<p>The only skill is doing it to one switch without touching the other 31. The mask takes care of that.</p>
+    </div>
     <p>Almost all register code is one of these four. Each one uses a mask and one operator. First, what each operator does to <b>one</b> bit:</p>
     <div class="scroll"><table>
       <thead><tr><th>Operator</th><th>With a mask bit of 0</th><th>With a mask bit of 1</th><th>So it is used to</th></tr></thead>
@@ -1633,6 +1822,10 @@ bit 2 is NOT set</code></pre></figure>
 
   <article class="lesson">
     <h3><span class="n">3</span> Shifts: left, and the two kinds of right shift</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Take the number 50. Write a zero on the end and it becomes 500: ten times bigger. Remove the last digit of 57 and it becomes 5: ten times smaller, with the leftover thrown away.</p>
+<p>Shifting bits is the same thing in binary, except each place is worth <b>2</b> times more instead of 10. Shift left by 1 to double. Shift right by 1 to halve.</p>
+    </div>
     <p><b>Left shift</b>, <code>x &lt;&lt; n</code>, moves every bit <code>n</code> places toward the top. Zeros come in on the right. Bits pushed past the top are lost. As long as nothing is lost, <code>x &lt;&lt; n</code> is the same as multiplying by 2<sup>n</sup>.</p>
     <figure class="cb code"><figcaption><span>Left shift</span></figcaption><pre><code>0000 0101  &lt;&lt; 2  =  0001 0100        5 becomes 20, which is 5 x 4</code></pre></figure>
     <p><b>Right shift</b>, <code>x &gt;&gt; n</code>, moves every bit <code>n</code> places toward the bottom. Bits that fall off the right are lost. The question is: what comes in on the left? There are two answers, and each has a name.</p>
@@ -1671,6 +1864,7 @@ u &gt;&gt; 1  = 0111 1100   124    logical: zeros come in
 -1 &gt;&gt; 31 = -1
 (unsigned)-8 &gt;&gt; 1 = 0x7FFFFFFC</code></pre></figure>
     <p>Read the first four lines slowly. <code>s</code> and <code>u</code> hold the <b>same 8 bits</b>. Shifting <code>s</code> brought in a 1 at the top, because <code>s</code> is signed and negative. Shifting <code>u</code> brought in a 0, because <code>u</code> is unsigned. The type decides, not the bits.</p>
+    <details class="deeper"><summary>Go deeper: the two Arm shift instructions</summary><div class="sol-body">
     <p>The CPU has a separate instruction for each kind. Here is what the same clang produces for Cortex-M4:</p>
     <div class="side">
       <figure class="cb asm"><figcaption><span>int x &gt;&gt; 1: arithmetic</span></figcaption><pre><code>sar:
@@ -1680,6 +1874,7 @@ u &gt;&gt; 1  = 0111 1100   124    logical: zeros come in
     lsrs  r0, r0, #1    @ Logical Shift Right
     bx    lr</code></pre></figure>
     </div>
+    </div></details>
     <ul>
       <li><code>-7 &gt;&gt; 1</code> is −4, but <code>-7 / 2</code> is −3. Arithmetic shift rounds down. Division rounds toward zero. You saw this on Day 1, and it is why you must not swap a division for a shift on signed values.</li>
       <li><code>-1 &gt;&gt; 31</code> is still −1, because every bit coming in is a copy of the 1 at the top.</li>
@@ -1689,6 +1884,10 @@ u &gt;&gt; 1  = 0111 1100   124    logical: zeros come in
 
   <article class="lesson">
     <h3><span class="n">4</span> The two shift traps: the sign bit, and shifting too far</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>An <code>int</code> has 32 places, and the leftmost one is special: it means "this number is negative". <b>Trap A</b> is pushing a 1 into that special place by accident. <b>Trap B</b> is pushing a number 32 places when there are only 32 places, so nothing sensible is left.</p>
+<p>C gives no answer for either one. The fix for the first is one letter: write <code>1u</code>, not <code>1</code>. The fix for the second is to never shift by 32 or more.</p>
+    </div>
     <p>First, one plain definition, because the rest of this lesson depends on it.</p>
     <div class="rule"><b>Undefined behavior (UB)</b> means the C standard gives <b>no answer at all</b> for that line. It is not "you get a strange number". It is "anything is allowed". The program may print what you expect today. A new compiler version or a higher <code>-O</code> level may do something different tomorrow, with no warning. On Day 1 you saw <code>x + 1 &gt; x</code> become a constant because of this.</div>
     <p>Most UB in bit code comes from two mistakes with <code>&lt;&lt;</code>.</p>
@@ -1740,7 +1939,8 @@ line 4: shift exponent 32 is too large for 32-bit type 'unsigned int'</code></pr
     <p>One note for C++: since C++20, <code>1 &lt;&lt; 31</code> is defined and gives −2,147,483,648. That removes the UB, but the 64-bit widening problem on line 2 is the same. Use <code>1u</code> in both languages.</p>
 
     <h4>Trap B: shifting by the full width or more</h4>
-    <p>For a 32-bit value, the shift count must be 0 to 31. Shifting by 32 or more is <b>undefined behavior</b>, even for unsigned types. Look at line 4 above: your Mac printed <b>1</b>, not 0. Here is why:</p>
+    <p>For a 32-bit value, the shift count must be 0 to 31. Shifting by 32 or more is <b>undefined behavior</b>, even for unsigned types. Look at line 4 above: your Mac printed <b>1</b>, not 0.</p>
+    <details class="deeper"><summary>Go deeper: why your Mac says 1 and Cortex-M4 says 0</summary><div class="sol-body">
     <ul>
       <li>The x86 shift instruction only looks at the bottom 5 bits of the count. 32 is <code>10 0000</code> in binary, and its bottom 5 bits are 0. So x86 shifted by 0 and left the 1 where it was.</li>
       <li>Cortex-M is different. Its shift-by-register instruction uses the bottom 8 bits of the count (per the Arm architecture manual), so a shift by 32 gives 0.</li>
@@ -1748,6 +1948,7 @@ line 4: shift exponent 32 is too large for 32-bit type 'unsigned int'</code></pr
     <figure class="cb asm"><figcaption><span>Cortex-M4: x &lt;&lt; n is one instruction, so the chip decides what n = 32 means</span></figcaption><pre><code>shl:
     lsls  r0, r1        @ r0 = x &lt;&lt; n, the count comes from a register
     bx    lr</code></pre></figure>
+    </div></details>
     <p>The same C line gives 1 on your Mac and 0 on the target. That is exactly why C calls it undefined: the standard does not force one answer on every chip. Where it bites in real code: building a mask for a field that can be 32 bits wide.</p>
     <figure class="cb code"><figcaption><span>The mask formula and its edge case</span></figcaption><pre><code>mask = (1u &lt;&lt; width) - 1u;    /* fine for width 1 to 31. width 32 is UB */</code></pre></figure>
     <p>In the build exercise you will write a mask macro that never shifts by 32.</p>
@@ -1755,6 +1956,10 @@ line 4: shift exponent 32 is too large for 32-bit type 'unsigned int'</code></pr
 
   <article class="lesson">
     <h3><span class="n">5</span> Two tricks for the lowest 1 bit</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Imagine a row of lights and you want to visit only the ones that are on, from right to left. You need two moves: "which is the first one on?" and "turn that one off, so I can find the next".</p>
+<p><code>x &amp; -x</code> answers the first. <code>x &amp; (x - 1)</code> does the second.</p>
+    </div>
     <p>You already know the first one from the warm-up. The second one is new.</p>
     <div class="rule"><code>x &amp; (x - 1)</code> removes the lowest 1 bit. &nbsp;·&nbsp; <code>x &amp; -x</code> keeps <b>only</b> the lowest 1 bit.</div>
     <p>Why does <code>x &amp; -x</code> work? On Day 1 you learned that <code>-x</code> equals <code>~x + 1</code>: flip every bit, then add 1. Follow it on <code>x = 0x58</code>:</p>
@@ -1814,6 +2019,7 @@ walk the set bits of 0101 1000:
         <button type="button" class="act" id="d2regReset">Reset to 0x1A58</button>
       </div>
     </div>
+    <details class="deeper"><summary>Go deeper: the Arm code and the edge cases</summary><div class="sol-body">
     <p>Each trick is two instructions on Cortex-M4:</p>
     <div class="side">
       <figure class="cb asm"><figcaption><span>x &amp; (x - 1)</span></figcaption><pre><code>clear_low:
@@ -1830,10 +2036,15 @@ walk the set bits of 0101 1000:
       <li><b>x = 0:</b> both tricks give 0. That is fine. But <code>__builtin_ctz(0)</code> is undefined, so check for zero first.</li>
       <li><b>Use unsigned:</b> for a signed <code>int</code> holding <code>INT_MIN</code>, <code>-x</code> overflows, which is UB. For <code>uint32_t</code>, <code>-x</code> is well defined: it wraps around.</li>
     </ul>
+    </div></details>
   </article>
 
   <article class="lesson">
     <h3><span class="n">6</span> Register fields: read and write a group of bits</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Think of a paper form where one row of boxes holds several answers: the first 4 boxes are your day, the next 8 are your code. To <b>read</b> your code you look only at those 8 boxes. To <b>change</b> it you erase just those 8 boxes, then write the new value there.</p>
+<p>If you skip the erase, old and new marks mix. A register field works exactly like this.</p>
+    </div>
     <p>A <b>field</b> is a group of bits inside a register that holds one setting. For example, a made-up control register might keep a clock divider in bits [11:4]. The other bits hold other settings, and you must not disturb them.</p>
     <h4>Reading a field: shift, then mask</h4>
     <p>To read bits [11:4]: first shift right by 4, so bit 4 lands in bit 0. Then AND with <code>0xFF</code> (eight 1s) to throw away everything above the field.</p>
@@ -1881,6 +2092,7 @@ reg &amp; ~mask       = 0001 0010 0011 0100 0101 0000 0000 1000   0x12345008   s
 (val &lt;&lt; 4) &amp; mask = 0000 0000 0000 0000 0000 1010 1011 0000   0x00000AB0   step 2: move the new value into place
 OR them           = 0001 0010 0011 0100 0101 1010 1011 1000   0x12345AB8   step 3: combine</code></pre></figure>
     <p>The field was <code>0110 0111</code> (0x67). After the write it is <code>1010 1011</code> (0xAB). Every bit outside [11:4] is unchanged. Compare the first and last lines to check.</p>
+    <details class="deeper"><summary>Go deeper: one Arm instruction for each direction</summary><div class="sol-body">
     <p>This is so common that Cortex-M4 has one instruction for each direction:</p>
     <div class="side">
       <figure class="cb asm"><figcaption><span>Read: (reg &gt;&gt; 4) &amp; 0xFFu</span></figcaption><pre><code>get_11_4:
@@ -1891,11 +2103,16 @@ OR them           = 0001 0010 0011 0100 0101 1010 1011 1000   0x12345AB8   step 
     bx    lr</code></pre></figure>
     </div>
     <p><code>ubfx</code> means Unsigned Bit Field eXtract. <code>bfi</code> means Bit Field Insert. You wrote the long C form, and the compiler recognized it. Write the clear C form and let the compiler find the instruction.</p>
+    </div></details>
     <p><b>The general mask</b> for a field <code>width</code> bits wide starting at bit <code>shift</code> is <code>((1u &lt;&lt; width) - 1u) &lt;&lt; shift</code>. For width 8 and shift 4, that is <code>0xFF &lt;&lt; 4</code> = <code>0x00000FF0</code>. Remember Trap B: width 32 breaks this formula.</p>
   </article>
 
   <article class="lesson">
     <h3><span class="n">7</span> volatile: telling the compiler a register is real hardware</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>You ask a friend to watch for the mailman. Your friend looks out of the window once, sees nobody, and says "no" for the rest of the day without looking again.</p>
+<p>The compiler does this to save time. It reads a value once and remembers it. That is fine for ordinary variables. It is wrong for a hardware pin that can change by itself. <code>volatile</code> means: <b>look out of the window every time.</b></p>
+    </div>
     <p>A <b>memory-mapped register</b> is a hardware register that you reach through a normal memory address. On an STM32F4, GPIOA's registers start at <code>0x40020000</code>, and its input data register, IDR, is at <code>0x40020010</code>. Reading IDR gives the level of each pin right now. That value can change at any time without your code doing anything, for example when a button is pressed.</p>
     <p>The compiler does not know this. It assumes memory only changes when your code writes to it. So if you poll a register without telling the compiler, it reads <b>once</b> and reuses the answer forever.</p>
     <figure class="cb code"><figcaption><span>Wait until input pin 5 reads 1 (from m4.c)</span></figcaption><pre><code>#define GPIOA_IDR     (*(volatile uint32_t *)0x40020010u)   /* input pins */
@@ -1903,6 +2120,8 @@ OR them           = 0001 0010 0011 0100 0101 1010 1011 1000   0x12345AB8   step 
 
 void wait_pin_nv(void) { while ((GPIOA_IDR_NV &amp; (1u &lt;&lt; 5)) == 0) { } }
 void wait_pin(void)    { while ((GPIOA_IDR &amp; (1u &lt;&lt; 5)) == 0) { } }</code></pre></figure>
+    <p>Compiled without <code>volatile</code>, the program reads the pin <b>once</b>. If the bit was 0, it then loops forever and never looks again. With <code>volatile</code>, it reads the pin every time round the loop.</p>
+    <details class="deeper"><summary>Go deeper: the real Cortex-M4 code for both loops</summary><div class="sol-body">
     <figure class="cb asm"><figcaption><span>Cortex-M4 -O2, without volatile: one read, then a loop that never ends</span></figcaption><pre><code>wait_pin_nv:
     movs  r0, #16           @ r0 = 0x0010
     movt  r0, #16386        @ top half = 0x4002, so r0 = 0x40020010
@@ -1934,6 +2153,7 @@ void wait_pin(void)    { while ((GPIOA_IDR &amp; (1u &lt;&lt; 5)) == 0) { } }</c
     bpl   .LBB5_1           @ still 0: go round
 .LBB5_4:
     bx    lr</code></pre></figure>
+    </div></details>
     <div class="rule"><b>What volatile does:</b> every read and write you wrote really happens, as many times as you wrote it, at the full width, and in the order you wrote them compared with other volatile accesses.</div>
     <p><b>What volatile does NOT do</b>, and interviewers check this:</p>
     <ul>
@@ -1946,6 +2166,10 @@ void wait_pin(void)    { while ((GPIOA_IDR &amp; (1u &lt;&lt; 5)) == 0) { } }</c
 
   <article class="lesson">
     <h3><span class="n">8</span> Read-modify-write is not atomic</h3>
+    <div class="plain"><h4>In plain words</h4>
+<p>Two people share a paper shopping list. You copy the list, add "milk" to your copy, and put your copy back. But while you were writing, the other person added "bread" to the original. Your copy replaces it, and the bread is gone.</p>
+<p>The CPU changes one bit the same way: copy the register, change the copy, put it back. If an interrupt changes the register in the middle, that change is lost.</p>
+    </div>
     <p><code>GPIOA_ODR |= 1u &lt;&lt; 5;</code> looks like one action: "turn on output 5". But the CPU cannot change one bit of memory by itself. It does three steps:</p>
     <figure class="cb asm"><figcaption><span>Cortex-M4 -O2: GPIOA_ODR |= 1u &lt;&lt; 5 (ODR is at 0x40020014, volatile)</span></figcaption><pre><code>led_on_rmw:
     movs  r0, #20
@@ -2007,6 +2231,8 @@ clear LED 5 only:       ODR = 0x01</code></pre></figure>
     movs  r1, #32           @ r1 = 1 &lt;&lt; 5
     str   r1, [r0]          @ ONE write. Nothing to interrupt.
     bx    lr</code></pre></figure>
+    <p>When the chip has no such register, there are three other fixes: give the bit its own address (<b>bit-banding</b>), <b>turn interrupts off</b> for a moment, or use an <b>atomic</b> operation for a variable in RAM.</p>
+    <details class="deeper"><summary>Go deeper: how those three fixes work</summary><div class="sol-body">
     <ol start="2">
       <li><b>Bit-banding (Cortex-M3 and M4 only).</b> The chip gives every bit in the first 1 MB of SRAM and of the peripheral area its <b>own 32-bit address</b> in an "alias" region. Writing 1 or 0 to that alias word changes only that one bit, and the bus does the read-modify-write as one step that the CPU cannot interrupt. The formula is: alias = alias base + (byte offset × 32) + (bit number × 4).</li>
     </ol>
@@ -2056,6 +2282,7 @@ void set_flag(void)
     bne   .LBB0_1              @ someone did: try again
     dmb   sy
     bx    lr</code></pre></figure>
+    </div></details>
     <div class="recap">
       <h4>Before you move on, say these from memory</h4>
       <ol>
@@ -2664,13 +2891,13 @@ int main(void)
     return 0;
 }</code></pre></figure>
       <figure class="cb out"><figcaption><span>One run on your Mac at build time (times vary run to run)</span></figcaption><pre><code>$ clang -O2 bench.c          # no POPCNT allowed
-shift loop:          31.70 ns per call
-__builtin_popcount:  2.73 ns per call
+shift loop:          23.95 ns per call
+__builtin_popcount:  1.99 ns per call
 same answers: yes
 
 $ clang -O2 -mpopcnt bench.c # POPCNT allowed
-shift loop:          29.57 ns per call
-__builtin_popcount:  2.10 ns per call
+shift loop:          22.52 ns per call
+__builtin_popcount:  1.52 ns per call
 same answers: yes</code></pre></figure>
       <p>"So the tradeoffs are: the loop costs time that depends on the input. The parallel count costs a fixed dozen instructions. A table costs flash. The instruction costs nothing but needs the right target flags, and if you ship a binary with <code>-mpopcnt</code> to a CPU without it, the program crashes with an illegal instruction. On an MCU I use <code>__builtin_popcount</code> and let the compiler pick the best code for the core."</p>
     </div></details>
@@ -2736,6 +2963,840 @@ printf("0x%X", v);</code></pre><details><summary>Answer</summary><p><b>0xF00.</b
     <a class="next-link" href="#top" data-open="plan">Back to the plan</a>
   </div>
   <p class="tomorrow"><b>Tomorrow, Day 3:</b> Bit manipulation II. XOR tricks, sign extension, Gray code, parity, rounding up to an alignment with <code>(x + a - 1) &amp; ~(a - 1)</code>, and endianness. You will reuse <code>bswap32</code> from today, so keep <code>fields.h</code> handy.</p>
+</section>
+
+</main>
+
+</div>
+<div id="lesson3" class="lessonView" hidden>
+<header class="top">
+  <a class="back" href="#top" data-open="plan">Back to the 60-day plan</a>
+  <div class="eyebrow">D03 · 0x03 · Week 1 · C, rebuilt from the metal</div>
+  <h1>Bit Tricks You Will Really Use</h1>
+  <p class="lede">Seven small ideas, one at a time. Each one starts in plain words, then a tiny example you can do on paper, then the code. Boxes marked "Go deeper" are optional: skip them the first time. Every output on this page came from running the code on your Mac.</p>
+  <div class="plan-grid" role="list" aria-label="Today's three hours">
+    <a role="listitem" href="#d3-setup"><b>10 min</b><span>Set up, warm up</span></a>
+    <a role="listitem" href="#d3-read"><b>60 min</b><span>Read 7 ideas</span></a>
+    <a role="listitem" href="#d3-code"><b>55 min</b><span>Solve 4 problems</span></a>
+    <a role="listitem" href="#d3-build"><b>25 min</b><span>Build and test</span></a>
+    <a role="listitem" href="#d3-explain"><b>20 min</b><span>Answer out loud</span></a>
+    <a role="listitem" href="#d3-quiz"><b>10 min</b><span>Predict the output</span></a>
+  </div>
+</header>
+
+<nav class="blocks" aria-label="Lesson sections">
+  <a href="#d3-setup">Set up</a><a href="#d3-read">Read</a><a href="#d3-code">Solve</a><a href="#d3-build">Build</a><a href="#d3-explain">Explain</a><a href="#d3-quiz">Quiz</a><a href="#d3-finish">Finish</a>
+</nav>
+
+<main>
+
+<section id="d3-setup" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-setup" data-tick="setup"> Done</label>
+    <div class="eyebrow">Step 1 · 10 minutes</div>
+    <h2>Set up and warm up</h2>
+  </div>
+  <figure class="cb term"><figcaption><span>Terminal</span><button class="copy" type="button">Copy</button></figcaption><pre><code>mkdir -p ~/embedded-portfolio/day03/build
+cd ~/embedded-portfolio/day03
+cp ../day02/bin.h .</code></pre></figure>
+  <p><code>bin.h</code> is yesterday's helper that prints a number in binary. You will use it again.</p>
+  <h3 class="sub">Warm-up: three things you already know</h3>
+  <p>Say each answer before you open it.</p>
+  <div class="qa">
+    <details><summary>What is 0x2C in binary?</summary><div class="ans"><p><code>0010 1100</code>. One hex digit is four bits: 2 is <code>0010</code>, C is <code>1100</code>.</p></div></details>
+    <details><summary>What does a mask do in x &amp; mask?</summary><div class="ans"><p>It keeps the bits where the mask has a 1. Every other bit becomes 0.</p></div></details>
+    <details><summary>How is −1 stored in 8 bits?</summary><div class="ans"><p><code>1111 1111</code>. Adding 1 rolls it over to <code>0000 0000</code>, which is 0. That is what −1 should do.</p></div></details>
+  </div>
+</section>
+
+<section id="d3-read" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-read" data-tick="read"> Done</label>
+    <div class="eyebrow">Step 2 · 60 minutes</div>
+    <h2>Read this</h2>
+  </div>
+
+  <article class="lesson">
+    <h3><span class="n">1</span> XOR: the "are they different?" operator</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>Think of a light with two switches, one at each end of a hallway. Flip either switch and the light changes. Flip the same switch twice and you are back where you started.</p>
+      <p>XOR, written <code>^</code>, works like that. It compares two bits and answers one question: <b>are they different?</b> Different gives 1. Same gives 0.</p>
+    </div>
+    <h4>Tiny example</h4>
+    <figure class="cb code"><figcaption><span>Compare each column</span></figcaption><pre><code>a      = 1 1 0 0
+b      = 1 0 1 0
+         | | | |
+a ^ b  = 0 1 1 0      same, different, different, same</code></pre></figure>
+    <p>From that one rule you get three facts. These three are all you need:</p>
+    <ol>
+      <li><b>A number XOR itself is 0.</b> Every column is the same.</li>
+      <li><b>A number XOR 0 is unchanged.</b> A 0 means "do not flip".</li>
+      <li><b>Order does not matter.</b> You can shuffle a chain of XORs any way you like.</li>
+    </ol>
+    <h4>See it run</h4>
+    <figure class="cb code"><figcaption><span>xor.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdio.h&gt;
+#include "bin.h"
+
+int main(void)
+{
+    uint32_t a = 0xC, b = 0xA;                        /* 1100 and 1010 */
+    printf("a       = %s\n", bin(a, 4));
+    printf("b       = %s\n", bin(b, 4));
+    printf("a ^ b   = %s   1 where they differ\n", bin(a ^ b, 4));
+    printf("a ^ a   = %s   same with same: nothing left\n", bin(a ^ a, 4));
+    printf("a ^ 0   = %s   nothing to flip: a stays\n", bin(a ^ 0, 4));
+    printf("a ^ b ^ b = %s   flip twice: back to a\n", bin(a ^ b ^ b, 4));
+    return 0;
+}</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>a       = 1100
+b       = 1010
+a ^ b   = 0110   1 where they differ
+a ^ a   = 0000   same with same: nothing left
+a ^ 0   = 1100   nothing to flip: a stays
+a ^ b ^ b = 1100   flip twice: back to a</code></pre></figure>
+    <div class="rule"><b>Why it is useful: pairs cancel.</b> In <code>7 ^ 4 ^ 7</code>, move the two 7s together. They become 0, and only 4 is left. That one idea solves a whole family of interview problems, including two today.</div>
+    <details class="deeper"><summary>Go deeper: the swap trick, and why not to use it</summary><div class="sol-body">
+      <p>You can swap two numbers with no third variable: <code>a ^= b; b ^= a; a ^= b;</code>. Interviewers like to ask about it.</p>
+      <p>Do not use it in real code. If <code>a</code> and <code>b</code> are the same variable in memory, the first step makes it 0 and the value is lost. A normal temporary variable is clearer, and the compiler keeps it in a register anyway.</p>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">2</span> Sign extension: keep a negative number negative</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>Picture a car's odometer that has only a few digits. It reads 0000. Roll it <b>back</b> by one and it shows 9999. So on that dial, 9999 can mean "one before zero", which is −1.</p>
+      <p>Now copy 9999 onto a bigger, 6-digit dial as 009999. The meaning is lost: it looks like nine thousand. To keep the meaning you must fill the new digits with 9s: 999999.</p>
+      <p><b>Sign extension</b> is that fill step, done in binary. When a small negative number moves into a bigger box, the new bits must be filled with 1s.</p>
+    </div>
+    <h4>Tiny example: 4 bits into 8 bits</h4>
+    <p>The leftmost bit is called the <b>sign bit</b>. If it is 1, the number is negative. So copy the sign bit into all the new places.</p>
+    <figure class="cb code"><figcaption><span>Copy the leftmost bit into the new places</span></figcaption><pre><code> 5 is      0101   -&gt;   0000 0101     sign bit 0: fill with 0s
+-3 is      1101   -&gt;   1111 1101     sign bit 1: fill with 1s
+
+wrong:     1101   -&gt;   0000 1101     this is 13, not -3</code></pre></figure>
+    <h4>Why you will meet this at work</h4>
+    <p>C does this for you when the small type is one it knows, such as <code>int8_t</code>. But many sensors and ADCs (chips that turn a voltage into a number) give you <b>12 bits</b>, and C has no 12-bit type. The 12 bits arrive inside a 16-bit value with zeros on top, so −5 looks like 4091. You must fix it yourself.</p>
+    <h4>The fix, in three steps</h4>
+    <p>A 12-bit dial has 4096 positions (2<sup>12</sup>). The top half of the dial means negative numbers. So: if the sign bit is on, subtract 4096.</p>
+    <figure class="cb code"><figcaption><span>signext.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+
+/* Turn a raw 12-bit sensor value into a normal signed number. */
+int16_t sext12(uint16_t raw)
+{
+    int v = raw &amp; 0x0FFF;      /* 1. keep only the 12 real bits */
+    if (v &amp; 0x0800)            /* 2. is bit 11, the sign bit, set? */
+        v -= 4096;             /* 3. yes: subtract 2^12 */
+    return (int16_t)v;
+}
+
+#ifndef NO_MAIN
+int main(void)
+{
+    uint16_t raw[] = {0x000, 0x005, 0x7FF, 0x800, 0xFFB, 0xFFF};
+    for (int i = 0; i &lt; 6; i++)
+        printf("raw 0x%03X = %4u   means %5d\n",
+               (unsigned)raw[i], (unsigned)raw[i], sext12(raw[i]));
+    return 0;
+}
+#endif</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>raw 0x000 =    0   means     0
+raw 0x005 =    5   means     5
+raw 0x7FF = 2047   means  2047
+raw 0x800 = 2048   means -2048
+raw 0xFFB = 4091   means    -5
+raw 0xFFF = 4095   means    -1</code></pre></figure>
+    <p>Check one by hand: <code>0xFFB</code> is 4091. Its sign bit, bit 11, is 1. And 4091 − 4096 = <b>−5</b>.</p>
+    <div class="rule"><b>Remember:</b> for an N-bit number, if bit N−1 is 1, subtract 2<sup>N</sup>.</div>
+    <details class="deeper"><summary>Go deeper: the shift version and the Arm instruction</summary><div class="sol-body">
+      <p>You will also see this one-liner: <code>(int32_t)(raw &lt;&lt; 20) &gt;&gt; 20</code>. It pushes the 12 bits to the very top of a 32-bit box, so the sign bit lands in bit 31. Then it shifts back down, and the right shift copies the sign bit into the empty places.</p>
+      <p>It relies on two compiler choices that gcc and clang both make: how a big unsigned value converts to <code>int32_t</code>, and right shift copying the sign bit (Day 2, Lesson 3). The subtract version relies on neither.</p>
+      <p>Cortex-M4 has one instruction for the job. <code>sbfx</code> means Signed Bit Field eXtract.</p>
+      <figure class="cb asm"><figcaption><span>Cortex-M4 -O2: the shift version</span></figcaption><pre><code>read12:
+    sbfx  r0, r0, #0, #12   @ take 12 bits from bit 0, copy the sign up
+    bx    lr</code></pre></figure>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">3</span> Parity: a one-bit error check</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>You send a friend a bag of marbles with a note: "I packed an even number." If your friend counts an odd number, one went missing on the way. The note cannot say <b>which</b> one. It only says something is wrong.</p>
+      <p><b>Parity</b> is that note for bits. Count the 1s. If the count is odd, parity is 1. If it is even, parity is 0.</p>
+    </div>
+    <h4>Tiny example</h4>
+    <figure class="cb code"><figcaption><span>Count the 1s</span></figcaption><pre><code>0101 0011   has four 1s    even   parity 0
+0111 0011   has five 1s    odd    parity 1</code></pre></figure>
+    <h4>How to compute it</h4>
+    <p>You do not need the full count, only odd or even. Start with <code>p = 0</code> and flip <code>p</code> every time you meet a 1. XOR does the flip.</p>
+    <figure class="cb code"><figcaption><span>parity.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdio.h&gt;
+#include "bin.h"
+
+/* 1 if x has an odd number of 1 bits, 0 if even. */
+unsigned parity8(uint8_t x)
+{
+    unsigned p = 0;
+    while (x != 0) {
+        p ^= x &amp; 1u;     /* flip p each time we meet a 1 */
+        x &gt;&gt;= 1;
+    }
+    return p;
+}
+
+#ifndef NO_MAIN
+int main(void)
+{
+    uint8_t sent = 0x53;                       /* 0101 0011 */
+    uint8_t got  = sent ^ (1u &lt;&lt; 5);           /* one bit flipped on the wire */
+    printf("sent %s   parity %u\n", bin(sent, 8), parity8(sent));
+    printf("got  %s   parity %u   does not match: error found\n", bin(got, 8), parity8(got));
+    got ^= 1u &lt;&lt; 2;                            /* a second bit flips */
+    printf("got  %s   parity %u   matches: error MISSED\n", bin(got, 8), parity8(got));
+    return 0;
+}
+#endif</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>sent 0101 0011   parity 0
+got  0111 0011   parity 1   does not match: error found
+got  0111 0111   parity 0   matches: error MISSED</code></pre></figure>
+    <p>The last line shows the limit. <b>One</b> flipped bit is caught. <b>Two</b> flipped bits cancel out and parity looks fine. That is why important data uses a stronger check called a CRC, which is Day 13.</p>
+    <p><b>Where you will see it:</b> a UART (the simple serial port on every microcontroller) can add one parity bit after each byte.</p>
+    <details class="deeper"><summary>Go deeper: parity without a loop</summary><div class="sol-body">
+      <p>Fold the number in half and XOR the halves. Pairs of 1s cancel, so odd or even does not change. Keep folding until one bit is left.</p>
+      <figure class="cb code"><figcaption><span>Folding a 32-bit value</span></figcaption><pre><code>x ^= x &gt;&gt; 16;
+x ^= x &gt;&gt; 8;
+x ^= x &gt;&gt; 4;
+x ^= x &gt;&gt; 2;
+x ^= x &gt;&gt; 1;
+return x &amp; 1u;</code></pre></figure>
+      <p>gcc and clang also have a built-in: <code>__builtin_parity(x)</code>.</p>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">4</span> Gray code: counting by changing one bit at a time</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>When a car's odometer goes from 0999 to 1000, all four digits move. Take a photo at that exact moment and you might catch 1999 or 0000: a number that was never true.</p>
+      <p>Binary has the same problem. Going from 3 (<code>011</code>) to 4 (<code>100</code>) changes all three bits. Real wires never change at exactly the same instant, so a reader can catch a wrong mix.</p>
+      <p><b>Gray code</b> is a different order of the same bit patterns, picked so that <b>each step changes exactly one bit</b>. Now a photo taken mid-step shows either the old number or the new one. Both are fine.</p>
+    </div>
+    <h4>Try it</h4>
+    <p>Press Next and watch the outlined bits. Those are the ones that just changed.</p>
+    <div class="reg" id="d3gray">
+      <div class="gray-rows">
+        <div class="gray-row"><span>Normal binary</span><div class="gray-bits" id="d3bin"></div><small id="d3binN"></small></div>
+        <div class="gray-row"><span>Gray code</span><div class="gray-bits" id="d3gry"></div><small id="d3gryN"></small></div>
+      </div>
+      <div class="reg-acts">
+        <button type="button" class="act" id="d3next">Next</button>
+        <button type="button" class="act" id="d3reset">Back to 0</button>
+        <span class="reg-bin" id="d3count">count = 0</span>
+      </div>
+    </div>
+    <h4>The formula</h4>
+    <p>To turn a normal number <code>n</code> into Gray code: shift it right by one, then XOR it with itself.</p>
+    <figure class="cb code"><figcaption><span>n = 6, by hand</span></figcaption><pre><code>n        = 1 1 0
+n &gt;&gt; 1   = 0 1 1
+n ^ that = 1 0 1      Gray code for 6</code></pre></figure>
+    <figure class="cb code"><figcaption><span>gray.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdio.h&gt;
+#include "bin.h"
+
+uint32_t to_gray(uint32_t n) { return n ^ (n &gt;&gt; 1); }
+
+uint32_t from_gray(uint32_t g)
+{
+    uint32_t n = 0;
+    while (g != 0) {      /* XOR together g, g &gt;&gt; 1, g &gt;&gt; 2, ... */
+        n ^= g;
+        g &gt;&gt;= 1;
+    }
+    return n;
+}
+
+#ifndef NO_MAIN
+int main(void)
+{
+    printf("n   binary  changed   Gray  changed\n");
+    for (uint32_t n = 0; n &lt; 8; n++) {
+        uint32_t prev = (n + 7) % 8;           /* the value before n, wrapping */
+        printf("%u    %s      %d       %s     %d\n", n,
+               bin(n, 3), __builtin_popcount(n ^ prev),
+               bin(to_gray(n), 3), __builtin_popcount(to_gray(n) ^ to_gray(prev)));
+    }
+    return 0;
+}
+#endif</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>n   binary  changed   Gray  changed
+0    000      3       000     1
+1    001      1       001     1
+2    010      2       011     1
+3    011      1       010     1
+4    100      3       110     1
+5    101      1       111     1
+6    110      2       101     1
+7    111      1       100     1</code></pre></figure>
+    <p>Look at the "changed" columns. Binary changes up to 3 bits at once. Gray always changes 1, even when it wraps from 7 back to 0.</p>
+    <h4>Two places it is used</h4>
+    <ul>
+      <li><b>Rotary encoders.</b> A knob or motor shaft has a disc with a pattern on it, read by small sensors. The sensors never line up perfectly. With Gray code, a slightly early sensor makes you off by one position at most, never far off.</li>
+      <li><b>A FIFO between two clocks.</b> A FIFO is a queue in hardware. One side writes and the other reads, and each may run on its own clock. Each side must look at the other side's position counter, possibly while it is changing. With Gray code it reads the old or the new position. An old position is safe: the queue just looks a little fuller or emptier than it is.</li>
+    </ul>
+    <details class="deeper"><summary>Go deeper: from Gray back to binary</summary><div class="sol-body">
+      <p><code>from_gray</code> above undoes it. The top bit is the same in both codes. Each lower binary bit is the XOR of all the Gray bits from the top down to that place. For <code>101</code>: 1, then 1^0 = 1, then 1^0^1 = 0. That gives <code>110</code>, which is 6.</p>
+      <p>One limit: the wrap from the last value back to 0 is a one-bit step only when the count is a power of two. That is one reason such FIFOs have sizes like 8, 16 or 32.</p>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">5</span> Rounding up to an alignment</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>Eggs come in boxes of 8. You need 13 eggs, so you must take 16. That is <b>rounding up to a multiple of 8</b>.</p>
+      <p>Memory works the same way. Hardware often wants data to start at an address that is a multiple of 4, 8 or 32. Such an address is called <b>aligned</b>. Your allocator has to round up to reach one.</p>
+    </div>
+    <h4>First, rounding down is easy</h4>
+    <p>In binary, a multiple of 8 always ends in three 0s. So to round <b>down</b> to a multiple of 8, turn the last three bits into 0. The mask that does it is <code>~(8 - 1)</code>: 8 − 1 is <code>0111</code>, and <code>~</code> flips it.</p>
+    <figure class="cb code"><figcaption><span>Round 13 down to a multiple of 8</span></figcaption><pre><code>13          = 0000 1101
+~(8 - 1)    = 1111 1000
+13 &amp; that   = 0000 1000   = 8</code></pre></figure>
+    <h4>Then rounding up is one extra step</h4>
+    <p>Add 7 first, then round down. Adding 7 carries any number up to the next multiple of 8, or just past it. A number already on a multiple does not reach the next one, so it stays.</p>
+    <figure class="cb code"><figcaption><span>Round up to a multiple of 8</span></figcaption><pre><code>13 + 7 = 20,  round down -&gt; 16     13 goes up to 16
+16 + 7 = 23,  round down -&gt; 16     16 stays, it was already aligned
+17 + 7 = 24,  round down -&gt; 24     17 goes up to 24</code></pre></figure>
+    <figure class="cb code"><figcaption><span>align.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdio.h&gt;
+#include "bin.h"
+
+/* a must be a power of two: 1, 2, 4, 8, 16 ... */
+uint32_t align_down(uint32_t x, uint32_t a) { return x &amp; ~(a - 1u); }
+uint32_t align_up(uint32_t x, uint32_t a)   { return (x + a - 1u) &amp; ~(a - 1u); }
+
+#ifndef NO_MAIN
+int main(void)
+{
+    printf("x = 13          %s\n", bin(13, 8));
+    printf("13 + 7 = 20     %s\n", bin(20, 8));
+    printf("~(8 - 1)        %s   zeros in the low 3 bits\n", bin(~7u, 8));
+    printf("20 &amp; ~7 = %u    %s\n\n", 20 &amp; ~7u, bin(20 &amp; ~7u, 8));
+    for (uint32_t x = 15; x &lt;= 17; x++)
+        printf("x = %u   down to 8s: %2u   up to 8s: %2u\n", x, align_down(x, 8), align_up(x, 8));
+    return 0;
+}
+#endif</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>x = 13          0000 1101
+13 + 7 = 20     0001 0100
+~(8 - 1)        1111 1000   zeros in the low 3 bits
+20 &amp; ~7 = 16    0001 0000
+
+x = 15   down to 8s:  8   up to 8s: 16
+x = 16   down to 8s: 16   up to 8s: 16
+x = 17   down to 8s: 16   up to 8s: 24</code></pre></figure>
+    <div class="rule"><b>Remember:</b> round up is <code>(x + a - 1) &amp; ~(a - 1)</code>. Read it as "add almost one box, then drop the leftovers". It only works when <code>a</code> is a power of two.</div>
+    <details class="deeper"><summary>Go deeper: the limits, and the Arm code</summary><div class="sol-body">
+      <ul>
+        <li><b>Not a power of two?</b> The mask trick fails, because multiples of 6 do not end in a fixed number of zeros. Use <code>(x + a - 1) / a * a</code>.</li>
+        <li><b>Very large x?</b> <code>x + a - 1</code> can wrap around to a small number. A careful allocator checks for that first.</li>
+        <li><b>Is x already aligned?</b> Test <code>(x &amp; (a - 1)) == 0</code>.</li>
+      </ul>
+      <figure class="cb asm"><figcaption><span>Cortex-M4 -O2: round up to a multiple of 8</span></figcaption><pre><code>align_up8:
+    adds  r0, #7        @ add almost one box
+    bic   r0, r0, #7    @ clear the low 3 bits
+    bx    lr</code></pre></figure>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">6</span> Endianness: which byte goes first?</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>Some people write the date day first. Others write the year first. Same date, different order. You only get a problem when two people swap dates and have not agreed on the order.</p>
+      <p>A 32-bit number takes 4 bytes, and memory holds one byte per address. So every computer must pick an order. <b>Endianness</b> is the name for that choice.</p>
+    </div>
+    <h4>Tiny example: storing 0x12345678</h4>
+    <p><code>12</code> is the big end: it is worth the most. <code>78</code> is the little end.</p>
+    <div class="scroll"><table class="nums">
+      <thead><tr><th>Address</th><th>+0</th><th>+1</th><th>+2</th><th>+3</th><th>Used by</th></tr></thead>
+      <tbody>
+        <tr class="hit"><td><b>Little-endian</b>, little end first</td><td><code>78</code></td><td><code>56</code></td><td><code>34</code></td><td><code>12</code></td><td>your Mac, nearly all Cortex-M chips</td></tr>
+        <tr><td><b>Big-endian</b>, big end first</td><td><code>12</code></td><td><code>34</code></td><td><code>56</code></td><td><code>78</code></td><td>network packets</td></tr>
+      </tbody>
+    </table></div>
+    <p>Only the order of the <b>bytes</b> changes. The bits inside each byte stay as they are.</p>
+    <h4>How to find out which one you have</h4>
+    <p>Store a number, then look at the byte at the first address. If you see the little end, the machine is little-endian.</p>
+    <figure class="cb code"><figcaption><span>endian.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    uint32_t v = 0x12345678;
+    const uint8_t *p = (const uint8_t *)&amp;v;     /* look at v one byte at a time */
+
+    for (int i = 0; i &lt; 4; i++)
+        printf("address +%d holds 0x%02X\n", i, p[i]);
+
+    printf("this machine is %s-endian\n", p[0] == 0x78 ? "little" : "big");
+
+#if __BYTE_ORDER__ == __ORDER_LITTLE_ENDIAN__   /* gcc and clang set this */
+    printf("the compiler says: little\n");
+#else
+    printf("the compiler says: big\n");
+#endif
+    return 0;
+}</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>address +0 holds 0x78
+address +1 holds 0x56
+address +2 holds 0x34
+address +3 holds 0x12
+this machine is little-endian
+the compiler says: little</code></pre></figure>
+    <p>The program shows both ways interviewers ask for. The byte check happens at <b>runtime</b>, while the program runs. The <code>#if</code> happens at <b>compile time</b>, before the program exists.</p>
+    <h4>When it matters</h4>
+    <p>Inside one machine you never notice. It matters when bytes <b>leave</b>: a network packet, a file, or a sensor that sends its high byte first. Internet protocols agreed on big-endian, and that is all <b>network byte order</b> means.</p>
+    <p>The safe way to read such data is to build the number yourself from bytes. The shifts say what each byte is worth, so the code is right on every machine.</p>
+    <figure class="cb code"><figcaption><span>wire.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+/* Read a 32-bit big-endian number from bytes. Works on every machine. */
+uint32_t get_be32(const uint8_t *b)
+{
+    return ((uint32_t)b[0] &lt;&lt; 24) | ((uint32_t)b[1] &lt;&lt; 16) |
+           ((uint32_t)b[2] &lt;&lt; 8)  |  (uint32_t)b[3];
+}
+
+#ifndef NO_MAIN
+int main(void)
+{
+    uint8_t packet[4] = {0x00, 0x00, 0x01, 0x02};     /* 258, sent big end first */
+    uint32_t wrong;
+    memcpy(&amp;wrong, packet, 4);                        /* just copies the bytes */
+    printf("copied straight in: %u\n", wrong);
+    printf("get_be32:           %u\n", get_be32(packet));
+    return 0;
+}
+#endif</code></pre></figure>
+    <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>copied straight in: 33619968
+get_be32:           258</code></pre></figure>
+    <p>The packet held 258. Copying it straight in gave a nonsense number, because your Mac read the bytes in the opposite order.</p>
+    <div class="rule"><b>Remember:</b> little-endian puts the little end at the lowest address. The network is big-endian. At the border, build numbers with shifts.</div>
+    <details class="deeper"><summary>Go deeper: htonl, byte swap, and C++20</summary><div class="sol-body">
+      <ul>
+        <li><code>htonl</code> means "host to network long". It turns your machine's order into network order for 32 bits. <code>ntohl</code> goes back. <code>htons</code> and <code>ntohs</code> do 16 bits.</li>
+        <li>On a little-endian machine they are a byte swap, the <code>bswap32</code> you wrote yesterday. On a big-endian machine they do nothing.</li>
+        <li>C++20 has <code>std::endian::native</code> in the header <code>bit</code>. With gcc and clang in C, use <code>__BYTE_ORDER__</code> as above.</li>
+      </ul>
+      <figure class="cb asm"><figcaption><span>Cortex-M4 -O2: the byte swap is one instruction</span></figcaption><pre><code>swap_bytes:
+    rev   r0, r0
+    bx    lr</code></pre></figure>
+    </div></details>
+  </article>
+
+  <article class="lesson">
+    <h3><span class="n">7</span> Bit arrays: 32 yes/no answers in one number</h3>
+    <div class="plain"><h4>In plain words</h4>
+      <p>A parking garage has a board of small lights, one per space. On means taken, off means free. To park, you look for the first light that is off.</p>
+      <p>A <b>bit array</b> (or bitset) is that board. Each bit is one light. A single <code>uint32_t</code> holds 32 of them, where 32 separate <code>bool</code> variables would take 32 bytes.</p>
+    </div>
+    <h4>Finding the right light</h4>
+    <p>With more than 32 flags you use an array of 32-bit words. To find flag number <code>i</code>, ask two questions:</p>
+    <ul>
+      <li><b>Which word?</b> <code>i / 32</code></li>
+      <li><b>Which bit inside that word?</b> <code>i % 32</code>, the remainder</li>
+    </ul>
+    <figure class="cb code"><figcaption><span>Where is flag 35?</span></figcaption><pre><code>35 / 32 = 1     word 1
+35 % 32 = 3     bit 3 of that word</code></pre></figure>
+    <p>After that, it is only yesterday's set, clear and test on that one word.</p>
+    <figure class="cb code"><figcaption><span>bitset.h</span><button class="copy" type="button">Copy</button></figcaption><pre><code>/* bitset.h: many yes/no flags, 32 of them packed in each uint32_t. */
+#ifndef BITSET_H
+#define BITSET_H
+#include &lt;stdbool.h&gt;
+#include &lt;stdint.h&gt;
+
+#define BS_WORDS(nbits) (((nbits) + 31u) / 32u)    /* words needed, rounded up */
+
+static inline void bs_set(uint32_t *bs, unsigned i)   { bs[i / 32] |=  (1u &lt;&lt; (i % 32)); }
+static inline void bs_clear(uint32_t *bs, unsigned i) { bs[i / 32] &amp;= ~(1u &lt;&lt; (i % 32)); }
+static inline bool bs_test(const uint32_t *bs, unsigned i) { return (bs[i / 32] &gt;&gt; (i % 32)) &amp; 1u; }
+
+/* Position of the first 0 bit, or -1 if every flag is 1. */
+static inline int bs_first_zero(const uint32_t *bs, unsigned nbits)
+{
+    for (unsigned w = 0; w &lt; BS_WORDS(nbits); w++) {
+        if (bs[w] == 0xFFFFFFFFu)
+            continue;                              /* 32 flags full: skip them all at once */
+        unsigned i = w * 32 + (unsigned)__builtin_ctz(~bs[w]);
+        return i &lt; nbits ? (int)i : -1;            /* ignore spare bits past the end */
+    }
+    return -1;
+}
+
+#endif</code></pre></figure>
+    <h4>Finding the first free one</h4>
+    <p>Read <code>bs_first_zero</code> in three steps:</p>
+    <ol>
+      <li>If a word is all 1s, every space in it is taken. Skip the whole word.</li>
+      <li>Otherwise flip the word with <code>~</code>. The free spaces, which were 0, are now 1.</li>
+      <li><code>__builtin_ctz</code> counts the zeros below the lowest 1. That count <b>is</b> the position of the first free space.</li>
+    </ol>
+    <figure class="cb code"><figcaption><span>First free space in 0000 0111</span></figcaption><pre><code>word     = 0000 0111     spaces 0, 1, 2 are taken
+~word    = 1111 1000     free spaces are now 1
+ctz      = 3             three zeros below the lowest 1: space 3 is free</code></pre></figure>
+    <p><b>Where it is used:</b> memory allocators track free blocks this way, and an RTOS uses one word to record which task priorities are ready to run.</p>
+    <details class="deeper"><summary>Go deeper: two traps</summary><div class="sol-body">
+      <ul>
+        <li><b><code>__builtin_ctz(0)</code> is undefined.</b> That is why the code checks for a full word first. If the word is not full, <code>~word</code> cannot be 0.</li>
+        <li><b>Spare bits at the end.</b> 40 flags need 2 words, which hold 64 bits. Bits 40 to 63 are always 0, so they look free. The <code>i &lt; nbits</code> check stops the function from handing out a space that does not exist.</li>
+        <li><b>Interrupts.</b> <code>bs_set</code> is a read-modify-write. If an interrupt also changes the same word, you need one of yesterday's fixes.</li>
+      </ul>
+    </div></details>
+    <div class="recap">
+      <h4>Before you move on, say these in your own words</h4>
+      <ol>
+        <li>What question does XOR answer? Why do pairs cancel?</li>
+        <li>Why does −5 from a 12-bit sensor look like 4091? How do you fix it?</li>
+        <li>What can parity catch, and what does it miss?</li>
+        <li>What is special about each step in Gray code?</li>
+        <li>How do you round 13 up to a multiple of 8 using bits?</li>
+        <li>In what order does your Mac store 0x12345678?</li>
+        <li>Where does flag 35 live in a bit array?</li>
+      </ol>
+    </div>
+  </article>
+</section>
+
+<section id="d3-code" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-code" data-tick="code"> Done</label>
+    <div class="eyebrow">Step 3 · 55 minutes</div>
+    <h2>Solve four problems</h2>
+  </div>
+  <p>Try each one for about 12 minutes, then open the solution. These are harder than yesterday's, so needing the hint is normal. If you needed the solution, mark the problem red and solve it again tomorrow.</p>
+
+  <article class="problem">
+    <div class="eyebrow">Problem 1 of 4 · Medium · LeetCode 371</div>
+    <h3>Sum of Two Integers</h3>
+    <p>Add two integers without using <code>+</code> or <code>-</code>. Example: <code>a = 5, b = 3</code> gives 8.</p>
+    <p><b>Write:</b> <code>int getSum(int a, int b);</code></p>
+    <details class="hint"><summary>Hint</summary><p>Add on paper, but do it in two passes. First add every column and ignore the carries. Then write down the carries. Which operator does each pass?</p></details>
+    <details class="sol"><summary>Solution and explanation</summary><div class="sol-body">
+      <div class="plain"><h4>The idea</h4>
+        <p>Add 27 + 15 the slow way. Add the columns and ignore carries: 2+1 = 3 and 7+5 gives 2, so 32. The carry is 10. Now add 32 + 10 = 42. Done.</p>
+        <p>Binary is the same, only easier. Adding two bits without the carry is <b>XOR</b>: 1+1 leaves 0. A carry happens only when both bits are 1, which is <b>AND</b>. The carry belongs one column to the left, so shift it left by 1.</p>
+      </div>
+      <figure class="cb code"><figcaption><span>get_sum.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>int getSum(int a, int b)
+{
+    unsigned x = (unsigned)a, y = (unsigned)b;
+    while (y != 0) {
+        unsigned carry = (x &amp; y) &lt;&lt; 1;   /* columns where both are 1 carry left */
+        x = x ^ y;                       /* add, ignoring carries */
+        y = carry;                       /* now add the carries, same way */
+    }
+    return (int)x;
+}</code></pre></figure>
+      <p>Watch 5 + 3. <code>x</code> is the sum so far. <code>y</code> is the carry still waiting to be added.</p>
+      <figure class="cb out"><figcaption><span>Real trace, 5 + 3</span></figcaption><pre><code>start    x = 0101 (5)   y = 0011 (3)
+round 1  x = 0110 (6)   y = 0010 (2)
+round 2  x = 0100 (4)   y = 0100 (4)
+round 3  x = 0000 (0)   y = 1000 (8)
+round 4  x = 1000 (8)   y = 0000 (0)</code></pre></figure>
+      <p>When no carry is left, <code>x</code> is the answer.</p>
+      <p><b>Does it always stop?</b> Yes. Each round, the lowest carry moves at least one place left. After 32 rounds at most, it has fallen off the end.</p>
+      <p><b>Why unsigned?</b> With a signed <code>int</code>, shifting a carry into the sign bit is undefined behavior (Day 2, Lesson 4). Negative numbers still work, because two's complement uses the same adding steps for both.</p>
+      <p><b>If they ask next:</b> "How do you subtract?" Add the negative: <code>getSum(a, getSum(~b, 1))</code>, because <code>~b + 1</code> is −b.</p>
+    </div></details>
+  </article>
+
+  <article class="problem">
+    <div class="eyebrow">Problem 2 of 4 · Medium · LeetCode 260</div>
+    <h3>Single Number III</h3>
+    <p>Every number appears twice, except two numbers that appear once. Find those two. Use only a few extra variables. Example: <code>[1, 2, 1, 3, 2, 5]</code> gives 3 and 5.</p>
+    <p><b>Write:</b> <code>void singleNumber3(const int *nums, int n, int out[2]);</code></p>
+    <details class="hint"><summary>Hint</summary><p>XOR everything. The pairs cancel, and you are left with <code>a ^ b</code>. A 1 bit in that result marks a place where <code>a</code> and <code>b</code> differ. Can you use that place to split the list into two teams?</p></details>
+    <details class="sol"><summary>Solution and explanation</summary><div class="sol-body">
+      <div class="plain"><h4>The idea</h4>
+        <p>You know how to find <b>one</b> lonely number: XOR everything. So split the list into two teams, with one lonely number in each. Then solve each team the easy way.</p>
+        <p>How do you split fairly? Find one bit where the two lonely numbers differ. Team 1 has that bit on. Team 0 has it off. Both copies of any pair look the same, so they always land on the same team and cancel there.</p>
+      </div>
+      <figure class="cb code"><figcaption><span>single3.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+
+void singleNumber3(const int *nums, int n, int out[2])
+{
+    uint32_t both = 0;
+    for (int i = 0; i &lt; n; i++)
+        both ^= (uint32_t)nums[i];         /* pairs cancel: both = a ^ b */
+
+    uint32_t diff = both &amp; -both;          /* one bit where a and b differ */
+
+    uint32_t a = 0, b = 0;
+    for (int i = 0; i &lt; n; i++) {
+        if ((uint32_t)nums[i] &amp; diff) a ^= (uint32_t)nums[i];   /* team 1 */
+        else                          b ^= (uint32_t)nums[i];   /* team 0 */
+    }
+    out[0] = (int)a;
+    out[1] = (int)b;
+}</code></pre></figure>
+      <figure class="cb out"><figcaption><span>Real trace, [1, 2, 1, 3, 2, 5]</span></figcaption><pre><code>XOR of everything = 0110, which is 3 ^ 5
+one differing bit = 0010
+team 1 (that bit is 1): 2 3 2   XOR = 3
+team 0 (that bit is 0): 1 1 5   XOR = 5</code></pre></figure>
+      <p><code>both &amp; -both</code> is yesterday's trick for keeping only the lowest 1. Any 1 bit would do. The lowest is just the easiest to get.</p>
+      <p><b>Cost:</b> two passes over the list, and a few variables. In interview terms, O(n) time and O(1) space.</p>
+      <p><b>Trap:</b> do the work in <code>uint32_t</code>. If <code>both</code> were a signed <code>int</code> holding the smallest possible value, <code>-both</code> would overflow.</p>
+    </div></details>
+  </article>
+
+  <article class="problem">
+    <div class="eyebrow">Problem 3 of 4 · Medium · LeetCode 137</div>
+    <h3>Single Number II</h3>
+    <p>Every number appears <b>three</b> times, except one that appears once. Find it. Example: <code>[2, 2, 3, 2]</code> gives 3.</p>
+    <p><b>Write:</b> <code>int singleNumber2(const int *nums, int n);</code></p>
+    <details class="hint"><summary>Hint</summary><p>XOR alone fails here, because three copies do not cancel. Look at one bit column instead. If a number appears three times, how many 1s does it add to that column?</p></details>
+    <details class="sol"><summary>Solution and explanation</summary><div class="sol-body">
+      <div class="plain"><h4>The idea</h4>
+        <p>Write the numbers in binary, one under another, and count the 1s in each column. A number that appears three times adds 3 or 0 to a column. So if a column's count is not a multiple of 3, the extra 1 came from the lonely number.</p>
+      </div>
+      <figure class="cb code"><figcaption><span>Count each column for 2, 2, 3, 2</span></figcaption><pre><code>2 = 1 0
+2 = 1 0
+3 = 1 1
+2 = 1 0
+    ---
+    4 1        1s in each column
+    1 1        remainder after dividing by 3
+               binary 11 = 3, the answer</code></pre></figure>
+      <figure class="cb code"><figcaption><span>single2.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+
+int singleNumber2(const int *nums, int n)
+{
+    uint32_t result = 0;
+    for (int bit = 0; bit &lt; 32; bit++) {
+        int count = 0;
+        for (int i = 0; i &lt; n; i++)
+            count += ((uint32_t)nums[i] &gt;&gt; bit) &amp; 1u;   /* how many have this bit? */
+        if (count % 3 != 0)                             /* the triples cannot explain it */
+            result |= 1u &lt;&lt; bit;
+    }
+    return (int)result;
+}</code></pre></figure>
+      <p>This is the version to write in an interview. It is easy to explain, it handles negative numbers, and it uses no extra memory.</p>
+      <details class="deeper"><summary>Go deeper: the famous one-pass version</summary><div class="sol-body">
+        <p>Each bit position only needs a tiny counter: 0, 1, 2, then back to 0. A counter up to 2 needs two bits. <code>ones</code> holds one of them for all 32 columns, and <code>twos</code> holds the other.</p>
+        <figure class="cb code"><figcaption><span>single2_fast.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdint.h&gt;
+
+int singleNumber2_fast(const int *nums, int n)
+{
+    uint32_t ones = 0, twos = 0;
+    for (int i = 0; i &lt; n; i++) {
+        uint32_t x = (uint32_t)nums[i];
+        ones = (ones ^ x) &amp; ~twos;    /* bits seen once so far  */
+        twos = (twos ^ x) &amp; ~ones;    /* bits seen twice so far */
+    }
+    return (int)ones;
+}</code></pre></figure>
+        <p>Follow one column where a 1 arrives three times:</p>
+        <div class="scroll"><table class="nums">
+          <thead><tr><th>1s seen</th><th>ones</th><th>twos</th></tr></thead>
+          <tbody><tr><td>none</td><td>0</td><td>0</td></tr><tr><td>first</td><td>1</td><td>0</td></tr><tr><td>second</td><td>0</td><td>1</td></tr><tr><td>third</td><td>0</td><td>0</td></tr></tbody>
+        </table></div>
+        <p>After three it is back to 0, so triples vanish. The lonely number's bits stay in <code>ones</code>.</p>
+      </div></details>
+    </div></details>
+  </article>
+
+  <article class="problem">
+    <div class="eyebrow">Problem 4 of 4 · Medium · LeetCode 89</div>
+    <h3>Gray Code</h3>
+    <p>Given <code>n</code>, return all 2<sup>n</sup> n-bit numbers in an order where neighbors differ by one bit. Start at 0. The last and the first must also differ by one bit. Example: <code>n = 2</code> can give <code>[0, 1, 3, 2]</code>.</p>
+    <p><b>Write:</b> <code>int *grayCode(int n, int *returnSize);</code></p>
+    <details class="hint"><summary>Hint</summary><p>You already have the formula from Lesson 4.</p></details>
+    <details class="sol"><summary>Solution and explanation</summary><div class="sol-body">
+      <p>Count normally from 0 to 2<sup>n</sup> − 1 and convert each number with <code>i ^ (i &gt;&gt; 1)</code>.</p>
+      <figure class="cb code"><figcaption><span>gray_code.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;stdlib.h&gt;
+
+int *grayCode(int n, int *returnSize)
+{
+    int size = 1 &lt;&lt; n;                     /* n bits give 2^n values */
+    int *ans = malloc((size_t)size * sizeof *ans);
+    *returnSize = ans ? size : 0;
+    if (ans == NULL)
+        return NULL;
+    for (int i = 0; i &lt; size; i++)
+        ans[i] = i ^ (i &gt;&gt; 1);
+    return ans;
+}</code></pre></figure>
+      <p><b>If you forget the formula</b>, build the list by mirroring. Take the list you have. Write it again backwards, and put a 1 in front of each of the new ones.</p>
+      <figure class="cb code"><figcaption><span>Mirror to grow the list</span></figcaption><pre><code>1 bit:   0  1
+mirror:  0  1 | 1  0
+2 bits: 00 01  11 10
+mirror: 00 01 11 10 | 10 11 01 00
+3 bits: 000 001 011 010  110 111 101 100</code></pre></figure>
+      <p>It works because at the fold the two neighbors are the same number, and only the new front bit differs.</p>
+    </div></details>
+  </article>
+</section>
+
+<section id="d3-build" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-build" data-tick="build"> Done</label>
+    <div class="eyebrow">Step 4 · 25 minutes</div>
+    <h2>Build and test</h2>
+  </div>
+  <h3 class="sub">Part A: test your four solutions</h3>
+  <p>Save each solution under the file name shown above it, then save this test next to them. An <code>assert</code> stops the program if its condition is false, so reaching the last line means everything passed.</p>
+  <figure class="cb code"><figcaption><span>lc_test.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;assert.h&gt;
+#include &lt;limits.h&gt;
+#include &lt;stdio.h&gt;
+
+#include "get_sum.c"
+#include "single2.c"
+#include "single2_fast.c"
+#include "single3.c"
+#include "gray_code.c"
+
+int main(void)
+{
+    assert(getSum(1, 2) == 3 &amp;&amp; getSum(-2, 3) == 1 &amp;&amp; getSum(-5, -7) == -12);
+    assert(getSum(INT_MAX, 0) == INT_MAX &amp;&amp; getSum(INT_MIN, 1) == INT_MIN + 1);
+    printf("getSum(-2, 3) = %d\n", getSum(-2, 3));
+
+    int t1[] = {2, 2, 3, 2}, t2[] = {0, 1, 0, 1, 0, 1, 99}, t3[] = {-4, 5, 5, 5};
+    assert(singleNumber2(t1, 4) == 3 &amp;&amp; singleNumber2(t2, 7) == 99 &amp;&amp; singleNumber2(t3, 4) == -4);
+    assert(singleNumber2_fast(t1, 4) == 3 &amp;&amp; singleNumber2_fast(t2, 7) == 99 &amp;&amp; singleNumber2_fast(t3, 4) == -4);
+    printf("singleNumber2([2,2,3,2]) = %d\n", singleNumber2(t1, 4));
+
+    int p1[] = {1, 2, 1, 3, 2, 5}, p2[] = {-1, 0}, out[2];
+    singleNumber3(p1, 6, out);
+    printf("singleNumber3([1,2,1,3,2,5]) = %d and %d\n", out[0], out[1]);
+    assert(out[0] + out[1] == 8 &amp;&amp; out[0] * out[1] == 15);
+    singleNumber3(p2, 2, out);
+    assert(out[0] + out[1] == -1 &amp;&amp; out[0] * out[1] == 0);
+
+    int size, *g = grayCode(3, &amp;size);
+    assert(g != NULL &amp;&amp; size == 8);
+    printf("grayCode(3) = ");
+    for (int i = 0; i &lt; size; i++) {
+        printf("%d ", g[i]);
+        assert(__builtin_popcount((unsigned)(g[i] ^ g[(i + 1) % size])) == 1);
+    }
+    printf("\n");
+    free(g);
+    printf("all tests passed\n");
+    return 0;
+}</code></pre></figure>
+  <figure class="cb term"><figcaption><span>Terminal</span><button class="copy" type="button">Copy</button></figcaption><pre><code>clang -std=c11 -g -Wall -Wextra -Werror -fsanitize=address,undefined lc_test.c -o build/lc_test
+./build/lc_test</code></pre></figure>
+  <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>getSum(-2, 3) = 1
+singleNumber2([2,2,3,2]) = 3
+singleNumber3([1,2,1,3,2,5]) = 3 and 5
+grayCode(3) = 0 1 3 2 6 7 5 4 
+all tests passed</code></pre></figure>
+  <h3 class="sub">Part B: the sensor fix and the bitset</h3>
+  <p>First write <code>sext12</code> and <code>bitset.h</code> yourself, from the ideas and not from the code. Then run this test. It checks all 4096 possible sensor values. The <code>#define NO_MAIN</code> line skips the <code>main</code> in signext.c, because a program can have only one.</p>
+  <figure class="cb code"><figcaption><span>bitset_test.c</span><button class="copy" type="button">Copy</button></figcaption><pre><code>#include &lt;assert.h&gt;
+#include &lt;stdio.h&gt;
+#include "bitset.h"
+
+#define NO_MAIN
+#include "signext.c"
+
+int main(void)
+{
+    uint32_t used[BS_WORDS(40)] = {0};             /* 40 flags fit in 2 words */
+    printf("words for 40 flags: %u\n", (unsigned)BS_WORDS(40));
+
+    assert(bs_first_zero(used, 40) == 0);
+    bs_set(used, 0); bs_set(used, 1); bs_set(used, 35);
+    assert(bs_test(used, 35) &amp;&amp; !bs_test(used, 34));
+    printf("0, 1, 35 used. first free: %d\n", bs_first_zero(used, 40));
+
+    for (unsigned i = 0; i &lt; 33; i++) bs_set(used, i);
+    printf("0 to 32 used.  first free: %d\n", bs_first_zero(used, 40));
+
+    for (unsigned i = 0; i &lt; 40; i++) bs_set(used, i);
+    printf("all 40 used.   first free: %d\n", bs_first_zero(used, 40));
+    bs_clear(used, 7);
+    printf("7 cleared.     first free: %d\n", bs_first_zero(used, 40));
+    assert(bs_first_zero(used, 40) == 7);
+
+    for (int v = -2048; v &lt;= 2047; v++)            /* every 12-bit value there is */
+        assert(sext12((uint16_t)(v &amp; 0x0FFF)) == v);
+    assert(sext12(0xF005) == 5);                   /* junk above bit 11 is ignored */
+    printf("sext12: all 4096 values correct\n");
+    return 0;
+}</code></pre></figure>
+  <figure class="cb term"><figcaption><span>Terminal</span><button class="copy" type="button">Copy</button></figcaption><pre><code>clang -std=c11 -g -Wall -Wextra -Werror -fsanitize=address,undefined bitset_test.c -o build/bitset_test
+./build/bitset_test</code></pre></figure>
+  <figure class="cb out"><figcaption><span>Output</span></figcaption><pre><code>words for 40 flags: 2
+0, 1, 35 used. first free: 2
+0 to 32 used.  first free: 33
+all 40 used.   first free: -1
+7 cleared.     first free: 7
+sext12: all 4096 values correct</code></pre></figure>
+  <p>Then break it on purpose. Remove the <code>i &lt; nbits</code> check and run it again. See which line changes, and say why.</p>
+  <h3 class="sub">Part C: save your work</h3>
+  <figure class="cb term"><figcaption><span>Terminal</span><button class="copy" type="button">Copy</button></figcaption><pre><code>cd ~/embedded-portfolio
+git add .
+git commit -m "Day 3: XOR, sign extension, parity, Gray code, alignment, endianness, bitset"</code></pre></figure>
+</section>
+
+<section id="d3-explain" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-explain" data-tick="explain"> Done</label>
+    <div class="eyebrow">Step 5 · 20 minutes</div>
+    <h2>Answer these out loud</h2>
+  </div>
+  <p>Say your answer first, then open the model answer. Aim for the same idea in your own words, not the same sentences.</p>
+  <div class="qa">
+    <details><summary>Little endian or big endian: what is the difference, and what is network byte order?</summary><div class="ans"><p>"It's the order a multi-byte number's bytes take in memory. Little-endian puts the least significant byte at the lowest address, so <code>0x12345678</code> is stored as 78 56 34 12. Big-endian stores 12 34 56 78. x86 and nearly all Cortex-M parts run little-endian. Network byte order is big-endian, so I convert at the boundary with <code>htonl</code> and <code>ntohl</code>, or I build the value from bytes with shifts, which is right on any machine."</p></div></details>
+    <details><summary>How do you detect endianness at runtime and at compile time?</summary><div class="ans"><p>"At runtime I store a known value, such as <code>0x12345678</code>, and read its first byte through a <code>uint8_t</code> pointer. If it's <code>0x78</code>, the machine is little-endian. At compile time, gcc and clang define <code>__BYTE_ORDER__</code>, which I compare with <code>__ORDER_LITTLE_ENDIAN__</code>, and C++20 has <code>std::endian::native</code>. But I'd rather write code that doesn't need to know, by assembling values with shifts."</p></div></details>
+    <details><summary>Why use Gray code for encoders and FIFO pointers?</summary><div class="ans"><p>"Because only one bit changes per step. In normal binary, 3 to 4 changes three bits, and if I sample while they're changing I can read a value that was never there. With Gray code I get the old value or the new one. For an encoder that means at most one position of error. For a FIFO between two clocks, the other side's pointer may be slightly old, which only makes the FIFO look a bit fuller or emptier than it is. That's safe."</p></div></details>
+    <details><summary>A 12-bit signed ADC value arrives in a uint16_t. How do you get the right number?</summary><div class="ans"><p>"C can't sign-extend it for me, because it doesn't know the value is only 12 bits. I mask to 12 bits, check bit 11, and if it's set I subtract 4096. So <code>0xFFB</code> becomes −5. There's also a shift version, left by 20 then arithmetic right by 20, which on Cortex-M4 becomes one <code>sbfx</code>. I also check the datasheet, because some parts put the 12 bits at the top of the 16."</p></div></details>
+    <details><summary>Round an address up to a multiple of 8. How does it work?</summary><div class="ans"><p>"<code>(x + 7) &amp; ~7</code>. A multiple of 8 has its low three bits at zero. Clearing them rounds down, and adding 7 first turns that into rounding up while leaving an aligned value alone. The alignment must be a power of two, and I watch for the add wrapping around near the top of the range."</p></div></details>
+    <details><summary>What errors can a parity bit find?</summary><div class="ans"><p>"Any odd number of flipped bits. It misses an even number, because they cancel. And it can't say which bit is wrong, so it detects but can't correct. For packets or firmware images I use a CRC."</p></div></details>
+    <details><summary>How would you find the first free block out of 1,000?</summary><div class="ans"><p>"I keep one bit per block, so 32 words. I scan for the first word that isn't all ones, invert it, and count trailing zeros to get the first free position. That's 32 word checks at worst, not 1,000. I check that the result is below 1,000, because the last word has spare bits. If an interrupt can allocate too, I protect the find and the set together as one step."</p></div></details>
+  </div>
+</section>
+
+<section id="d3-quiz" class="block">
+  <div class="block-head">
+    <label class="tick"><input type="checkbox" id="d3-tick-quiz" data-tick="quiz"> Done</label>
+    <div class="eyebrow">Step 6 · 10 minutes</div>
+    <h2>Predict the output</h2>
+  </div>
+  <p>Write your answer on paper before opening each one.</p>
+  <div class="quiz">
+    <div class="q"><div class="q-n">Q1</div><pre class="snip"><code>printf("%d", 7 ^ 7 ^ 4);</code></pre><details><summary>Answer</summary><p><b>4.</b> The two 7s cancel.</p></details></div>
+    <div class="q"><div class="q-n">Q2</div><pre class="snip"><code>printf("%d", 6 ^ 3);</code></pre><details><summary>Answer</summary><p><b>5.</b> <code>110</code> and <code>011</code> differ in the first and last places: <code>101</code>.</p></details></div>
+    <div class="q"><div class="q-n">Q3</div><pre class="snip"><code>int v = 0xFFE;   /* 12-bit sensor value */
+if (v &amp; 0x800) v -= 4096;
+printf("%d", v);</code></pre><details><summary>Answer</summary><p><b>−2.</b> <code>0xFFE</code> is 4094, and 4094 − 4096 = −2.</p></details></div>
+    <div class="q"><div class="q-n">Q4</div><pre class="snip"><code>printf("%d", __builtin_parity(0xB));</code></pre><details><summary>Answer</summary><p><b>1.</b> <code>1011</code> has three 1s, which is odd.</p></details></div>
+    <div class="q"><div class="q-n">Q5</div><pre class="snip"><code>unsigned n = 4;
+printf("%u", n ^ (n &gt;&gt; 1));</code></pre><details><summary>Answer</summary><p><b>6.</b> <code>100</code> XOR <code>010</code> is <code>110</code>, the Gray code for 4.</p></details></div>
+    <div class="q"><div class="q-n">Q6</div><pre class="snip"><code>unsigned x = 21;
+printf("%u", (x + 15) &amp; ~15u);</code></pre><details><summary>Answer</summary><p><b>32.</b> This rounds 21 up to a multiple of 16.</p></details></div>
+    <div class="q"><div class="q-n">Q7</div><pre class="snip"><code>uint16_t v = 0xABCD;
+uint8_t *p = (uint8_t *)&amp;v;
+printf("%02X", p[0]);   /* on your Mac */</code></pre><details><summary>Answer</summary><p><b>CD.</b> Little-endian: the little end is at the lowest address.</p></details></div>
+    <div class="q"><div class="q-n">Q8</div><pre class="snip"><code>unsigned i = 70;
+printf("%u %u", i / 32, i % 32);</code></pre><details><summary>Answer</summary><p><b>2 6.</b> Flag 70 is bit 6 of word 2, because 2 × 32 = 64 and 70 − 64 = 6.</p></details></div>
+  </div>
+</section>
+
+<section id="d3-finish" class="block finish">
+  <div class="eyebrow">Finish</div>
+  <h2>You are done with Day 3 when you can</h2>
+  <ul class="exit">
+    <li>Explain why pairs cancel under XOR, and use it to find a lonely number.</li>
+    <li>Turn a 12-bit sensor value into the right signed number.</li>
+    <li>Say what parity catches and what it misses.</li>
+    <li>Convert a small number to Gray code on paper, and say why encoders use it.</li>
+    <li>Round up to a power of two and explain both steps.</li>
+    <li>Write the bytes of <code>0x12345678</code> in both orders, and read a big-endian number safely.</li>
+    <li>Find the word and bit for any flag in a bit array.</li>
+  </ul>
+  <div class="done-row">
+    <label class="done-box" for="dayDone"><input type="checkbox" id="dayDone"> Mark Day 3 done in my plan</label>
+    <a class="next-link" href="#top" data-open="plan">Back to the plan</a>
+  </div>
+  <p class="tomorrow"><b>Tomorrow, Day 4:</b> pointers and arrays, starting from what an address is. Also solve again any problem you marked red on Days 2 and 3.</p>
 </section>
 
 </main>
@@ -3044,8 +4105,68 @@ render();applyHide();
 })(document.getElementById("lesson2"));
 </script>
 <script>
+(function(R){
+
 (function(){
-  var planV=document.getElementById("planView"),TITLES={"1": "How C Becomes Machine Code", "2": "Bits, Masks and Register Fields"};
+  var store={
+    get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},
+    set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  };
+
+  // Copy buttons
+  R.querySelectorAll(".copy").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var code=btn.closest("figure").querySelector("code");
+      var flash=function(t){btn.textContent=t;setTimeout(function(){btn.textContent="Copy"},1400)};
+      var selectIt=function(){var r=document.createRange();r.selectNodeContents(code);var s=getSelection();s.removeAllRanges();s.addRange(r);flash("Selected")};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code.textContent).then(function(){flash("Copied")},selectIt)}else{selectIt()}
+    });
+  });
+
+  // Counter shown in binary and in Gray code; the bits that just changed get an outline
+  var count=0,prev=0;
+  function row(id,noteId,now,before){
+    var h="",changed=0;
+    for(var b=2;b>=0;b--){
+      var on=(now>>b)&1,ch=on!==((before>>b)&1);
+      if(ch)changed++;
+      h+='<b class="'+(on?"on":"")+(ch?" ch":"")+'">'+on+"</b>";
+    }
+    R.querySelector("#"+id).innerHTML=h;
+    R.querySelector("#"+noteId).textContent=changed?changed+(changed===1?" bit changed":" bits changed"):"";
+  }
+  var gray=function(n){return n^(n>>1)};
+  function paint(){
+    row("d3bin","d3binN",count,prev);
+    row("d3gry","d3gryN",gray(count),gray(prev));
+    R.querySelector("#"+"d3count").textContent="count = "+count;
+  }
+  R.querySelector("#"+"d3next").addEventListener("click",function(){prev=count;count=(count+1)%8;paint()});
+  R.querySelector("#"+"d3reset").addEventListener("click",function(){prev=count=0;paint()});
+  paint();
+
+  // Step ticks, saved in this browser
+  var ticks=store.get("p60.d3.ticks",{});
+  R.querySelectorAll("[data-tick]").forEach(function(c){
+    var k=c.dataset.tick;c.checked=!!ticks[k];
+    c.addEventListener("change",function(){if(c.checked)ticks[k]=1;else delete ticks[k];store.set("p60.d3.ticks",ticks)});
+  });
+
+  // Shares its record with the plan page
+  var done=store.get("p60.done",{}),box=R.querySelector("#"+"dayDone");
+  box.checked=!!done[3];
+  box.addEventListener("change",function(){
+    done=store.get("p60.done",{});
+    if(box.checked)done[3]=1;else delete done[3];
+    store.set("p60.done",done);
+  });
+})();
+
+})(document.getElementById("lesson3"));
+</script>
+<script>
+(function(){
+  var planV=document.getElementById("planView"),TITLES={"1": "How C Becomes Machine Code", "2": "Bits, Masks and Register Fields", "3": "Bit Tricks You Will Really Use"};
   function views(){return document.querySelectorAll(".lessonView")}
   function show(which){
     var lesson=which!=="plan";
@@ -3068,7 +4189,7 @@ render();applyHide();
 <script>
 /* Where you are: first unfinished day, and the market panel. */
 (function(){
-  var LESSONS=[1, 2];
+  var LESSONS=[1, 2, 3];
   var panel=document.getElementById("resumePanel");
   function doneMap(){try{return JSON.parse(localStorage.getItem("p60.done")||"{}")}catch(e){return {}}}
   window.p60Resume=function(){
